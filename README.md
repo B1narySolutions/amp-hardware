@@ -20,7 +20,8 @@ Status: laid out, not ordered. `amp-board/DESIGN.md` lists what is still open.
 
 ## Where to look
 
-- `amp-board/DESIGN.md`: how the board works and why, the decisions made, and what is still open
+- `make check`: ERC, DRC and the tests in `amp-board/checks/` of what the board has to do; `make help` lists the rest
+- `amp-board/DESIGN.md`: the reasons, the decisions made, and what is still open
 - `amp-board/TEST_PLAN.md`: bring-up and test steps
 - `amp-board/amp-board.kicad_pro`: the KiCad project. Part numbers (DigiKey, LCSC) are fields on the schematic's
   parts; the order files are generated from them into `amp-board/fab/`, which git ignores

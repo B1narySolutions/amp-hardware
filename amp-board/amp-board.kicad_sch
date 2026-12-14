@@ -16365,13 +16365,13 @@
 		(property "Reference" "C21" (at 388.62 42.545 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Value" "10uF" (at 388.62 45.085 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/KGM_X7R.pdf" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "Description" "" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "KGM21AR71C106KU" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Manufacturer" "KYOCERA AVX" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "DigiKey" "478-KGM21AR71C106KUCT-ND" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL21A106KAYNNNE" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "1276-CL21A106KAYNNNECT-ND" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(property "LCSC" "C15850" (at 386.08 43.18 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at 386.08 43.18 0)
 			(hide yes)
 			(effects

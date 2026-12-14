@@ -4960,17 +4960,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT10K0"
 			(at 0 0 0)
 			(hide yes)
@@ -5094,17 +5083,6 @@
 		)
 		(property "Description" ""
 			(at 154.94 217.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5250,17 +5228,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "JR2512X100E"
 			(at 0 0 0)
 			(hide yes)
@@ -5392,17 +5359,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "PCB terminal for external panel switch; choose DC-rated switch separately"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "1984617"
 			(at 0 0 0)
 			(hide yes)
@@ -5517,17 +5473,6 @@
 		)
 		(property "Description" ""
 			(at 307.34 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5666,17 +5611,6 @@
 		)
 		(property "Description" ""
 			(at 162.56 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5825,17 +5759,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT10K0"
 			(at 0 0 0)
 			(hide yes)
@@ -5960,17 +5883,6 @@
 		)
 		(property "Description" "Zener diode"
 			(at 85.09 41.91 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6108,17 +6020,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "M20-9990245"
 			(at 0 0 0)
 			(hide yes)
@@ -6233,17 +6134,6 @@
 		)
 		(property "Description" ""
 			(at 27.94 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6392,17 +6282,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "5738653d-b2e3-46d2-8ebb-ee8b4eb045ad")
 		)
@@ -6469,17 +6348,6 @@
 		)
 		(property "Description" ""
 			(at 294.64 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6600,17 +6468,6 @@
 		)
 		(property "Description" ""
 			(at 127 213.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6742,17 +6599,6 @@
 		)
 		(property "Description" ""
 			(at 218.44 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6893,17 +6739,6 @@
 		)
 		(property "Description" "Fuse"
 			(at 43.18 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Bel 0683G datasheet land pattern; hand-soldered (no JLC stock), excluded from the CPL"
-			(at 0 0 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7152,17 +6987,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "CL10B224KB8NNNC"
 			(at 0 0 0)
 			(hide yes)
@@ -7300,17 +7124,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "M20-9990245"
 			(at 0 0 0)
 			(hide yes)
@@ -7422,17 +7235,6 @@
 		)
 		(property "Description" ""
 			(at 104.14 149.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7665,17 +7467,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "C0805C105K5RACTU"
 			(at 0 0 0)
 			(hide yes)
@@ -7816,17 +7607,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "C0603C104K5RACTU"
 			(at 0 0 0)
 			(hide yes)
@@ -7957,17 +7737,6 @@
 		)
 		(property "Description" ""
 			(at 40.64 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8116,17 +7885,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "C0805C105K5RACTU"
 			(at 0 0 0)
 			(hide yes)
@@ -8246,7 +8004,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/KGM_X7R.pdf"
+		(property "Datasheet" "~"
 			(at 203.2 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -8267,7 +8025,7 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8278,18 +8036,7 @@
 				)
 			)
 		)
-		(property "MPN" "KGM21AR71C106KU"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "KYOCERA AVX"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -8311,7 +8058,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "478-KGM21AR71C106KUCT-ND"
+		(property "DigiKey" "1276-CL21A106KAYNNNECT-ND"
 			(at 203.2 69.85 0)
 			(hide yes)
 			(effects
@@ -8329,7 +8076,7 @@
 				)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at 203.2 69.85 0)
 			(hide yes)
 			(effects
@@ -8407,17 +8154,6 @@
 		)
 		(property "Description" ""
 			(at 327.66 76.2 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8539,17 +8275,6 @@
 		)
 		(property "Description" ""
 			(at 337.82 52.07 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "PROVISIONAL physical package: choose exact manufacturer part before fabrication"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8681,17 +8406,6 @@
 		)
 		(property "Description" ""
 			(at 307.34 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8841,17 +8555,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "adf174fb-b30d-4528-8ba7-48ddebc16ccd")
 		)
@@ -8918,17 +8621,6 @@
 		)
 		(property "Description" ""
 			(at 322.58 124.46 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9078,17 +8770,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "RC0603FR-072K2L"
 			(at 0 0 0)
 			(hide yes)
@@ -9211,17 +8892,6 @@
 		)
 		(property "Description" ""
 			(at 76.2 217.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "PROVISIONAL physical package: choose exact manufacturer part before fabrication"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9358,17 +9028,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "SRP1038A-100M"
 			(at 0 0 0)
 			(hide yes)
@@ -9492,17 +9151,6 @@
 		)
 		(property "Description" ""
 			(at 91.44 217.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9651,17 +9299,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Selected PJ-102AH; pins 1 center-positive, 2 sleeve GND; unused switched contact 3 left unconnected; no PCB cutout"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer" "Same Sky (Formerly CUI Devices)"
 			(at 0 0 0)
 			(hide yes)
@@ -9778,17 +9415,6 @@
 		)
 		(property "Description" ""
 			(at 218.44 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9937,17 +9563,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT10K0"
 			(at 0 0 0)
 			(hide yes)
@@ -10068,17 +9683,6 @@
 		)
 		(property "Description" ""
 			(at 294.64 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10208,17 +9812,6 @@
 		)
 		(property "Description" ""
 			(at 162.56 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10366,17 +9959,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Checked against JST S2B-XH-A (eXH.pdf), 2026-11-09"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "S2B-XH-A"
 			(at 0 0 0)
 			(hide yes)
@@ -10490,17 +10072,6 @@
 		)
 		(property "Description" ""
 			(at 58.42 217.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "PROVISIONAL physical package: choose exact manufacturer part before fabrication"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10639,17 +10210,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "PROVISIONAL physical package: choose exact manufacturer part before fabrication"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "EEU-FM1E101H"
 			(at 0 0 0)
 			(hide yes)
@@ -10773,17 +10333,6 @@
 		)
 		(property "Description" ""
 			(at 340.36 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10929,17 +10478,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "MPZ1608S221ATA00"
 			(at 0 0 0)
 			(hide yes)
@@ -11063,17 +10601,6 @@
 		)
 		(property "Description" ""
 			(at 205.74 172.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11215,17 +10742,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "IRF4905PBF"
 			(at 0 0 0)
 			(hide yes)
@@ -11343,17 +10859,6 @@
 		)
 		(property "Description" ""
 			(at 388.62 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11493,17 +10998,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT10K0"
 			(at 0 0 0)
 			(hide yes)
@@ -11625,17 +11119,6 @@
 		)
 		(property "Description" ""
 			(at 312.42 154.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11775,17 +11258,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT10K0"
 			(at 0 0 0)
 			(hide yes)
@@ -11909,17 +11381,6 @@
 		)
 		(property "Description" ""
 			(at 50.8 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12061,17 +11522,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT10K0"
 			(at 0 0 0)
 			(hide yes)
@@ -12200,17 +11650,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "1984617"
 			(at 0 0 0)
 			(hide yes)
@@ -12323,17 +11762,6 @@
 		)
 		(property "Description" ""
 			(at 162.56 140.97 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12482,17 +11910,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "C0805C105K5RACTU"
 			(at 0 0 0)
 			(hide yes)
@@ -12630,17 +12047,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "SRP1038A-100M"
 			(at 0 0 0)
 			(hide yes)
@@ -12769,17 +12175,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "1984617"
 			(at 0 0 0)
 			(hide yes)
@@ -12892,17 +12287,6 @@
 		)
 		(property "Description" ""
 			(at 40.64 105.41 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13049,17 +12433,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "MPN" "M20-9990245"
 			(at 0 0 0)
 			(hide yes)
@@ -13171,17 +12544,6 @@
 		)
 		(property "Description" ""
 			(at 246.38 33.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14454,17 +13816,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 76.2 185.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a9697907-db67-4f81-9c9d-9a90f94c3f3c")
 		)
@@ -14534,17 +13885,6 @@
 		)
 		(property "Description" "test point"
 			(at 200.66 236.22 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 76.2 200.66 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14632,17 +13972,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 109.22 185.42 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "fc798ff4-ef72-4bde-8725-fe4c1f95b8a9")
 		)
@@ -14712,17 +14041,6 @@
 		)
 		(property "Description" "test point"
 			(at 200.66 228.6 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 76.2 193.04 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14810,17 +14128,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 109.22 193.04 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "12876c2c-bbf4-42a4-9dd5-d81b84aaa799")
 		)
@@ -14899,17 +14206,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 109.22 200.66 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(pin "1"
 			(uuid "a8158b73-154d-4705-a6d0-2fc3ff151939")
 		)
@@ -14979,17 +14275,6 @@
 		)
 		(property "Description" "test point"
 			(at 200.66 243.84 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 76.2 208.28 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

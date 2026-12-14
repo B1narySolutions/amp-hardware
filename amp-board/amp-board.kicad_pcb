@@ -753,18 +753,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4b01110a-ec12-47eb-a3df-a09d7c4caef5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10B224KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -1613,18 +1601,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a83ba2aa-a77d-4f76-8ab1-baec5dad1e28")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "TPS3808EG50DBVR"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -2233,18 +2209,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "33c548f2-c7d1-43d1-aae3-e3cb290f297e")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -3462,18 +3426,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8c7d5949-4510-438f-b1b6-b7197a0507be")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10B224KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -4310,18 +4262,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d9e65f50-36a1-4315-90a0-2444cb161e65")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "C0603C104K5RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -4749,18 +4689,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "466d9118-49fa-46fb-9939-a6b41f2225c9")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "af79a096-96e8-4966-833e-ba4a3e191ac9")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5415,18 +5343,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "72ae3320-0794-41bc-92b5-fa3e4b2037fb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "MPZ1608S221ATA00"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -5632,18 +5548,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "411db3fc-d23a-4d90-b012-5025a9c3a19a")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -6507,18 +6411,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5170f43d-7dca-4174-9032-350e05433488")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10B224KB8NNNC"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -6736,18 +6628,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "PCB terminal for external panel switch; choose DC-rated switch separately"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4f3caa3c-654c-451d-b9cf-a451b084c21c")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -7135,18 +7015,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d0684831-da32-4322-b98f-be49846b56e4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "C0805C105K5RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -7368,18 +7236,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "93df4b57-8bca-4090-bdcd-18dcf5563208")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "RC0603FR-075K6L"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -7585,18 +7441,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "e27fab14-d711-42e0-a84e-f1b5f1a27284")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -8445,18 +8289,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "890b00c5-f2fa-4649-b083-3062c68f712f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT100K"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -8662,18 +8494,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "926debd8-3fa7-4528-a7b1-7d0d3a3e8529")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -9104,18 +8924,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "2c0a6882-7ba7-4ab0-b5b2-732d6b707e1b")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -10122,18 +9930,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c4cff0d5-0f5a-4777-92df-91dbba9108e4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "SRP1038A-100M"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -10731,18 +10527,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5b79872e-af76-40ce-8614-43d630ffeb87")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(path "/f6736f7f-a886-45cd-a179-bb502f0835ac/88950264-bb7d-4a54-9a8c-48d3d1434918")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
@@ -10848,18 +10632,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "aeaf2d97-7c3c-4380-9403-fb74964f90e6")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -11593,18 +11365,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b9076f52-32e4-4fa0-a23a-f64e49d824fe")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(path "/f6736f7f-a886-45cd-a179-bb502f0835ac/0fc0d661-ec2b-4fc4-9055-d4e83d42bace")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
@@ -11680,7 +11440,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/KGM_X7R.pdf"
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11714,7 +11474,7 @@
 				)
 			)
 		)
-		(property "MPN" "KGM21AR71C106KU"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11726,7 +11486,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KYOCERA AVX"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11738,7 +11498,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "478-KGM21AR71C106KUCT-ND"
+		(property "DigiKey" "1276-CL21A106KAYNNNECT-ND"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -11762,7 +11522,7 @@
 				)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -11919,18 +11679,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "64c2a3c5-ee14-4822-bae4-d628ddcdd1bd")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -12354,18 +12102,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "66ea8504-f739-43c8-a4d6-4f40fffeb3c5")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "GRM31C5C1E474JE01L"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -12583,18 +12319,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "41b4cf7d-27c7-47f2-a276-ae040eb69aa5")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -13328,18 +13052,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6f72e808-430b-4ea9-981a-09e60283d4be")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(path "/f6736f7f-a886-45cd-a179-bb502f0835ac/9c9a9741-10f0-4725-be35-add0d4cb6fd4")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
@@ -13654,18 +13366,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "9a4dc219-6c41-4503-813c-fb132f952dfc")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -15142,18 +14842,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4e8d0236-2d21-4ccb-8e6a-e0a059c775de")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "C0805C684K5RACTU"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -15584,18 +15272,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "10799aea-105c-4afb-82a3-cd1c0de33ef4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "C0603C104K5RACTU"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -15813,18 +15489,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7bc0f7e3-2fe3-4820-9198-951f19c2fde1")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -16682,18 +16346,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fce34a12-c587-47b6-a9f7-c53ad990cf67")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "M20-9990245"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -17173,18 +16825,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "5169ca58-1991-4efd-8cbb-1ee202c42ab3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(path "/f6736f7f-a886-45cd-a179-bb502f0835ac/3663e199-68a8-4e76-8c0c-5b27f51519b3")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
@@ -17290,18 +16930,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "PROVISIONAL physical package: choose exact manufacturer part before fabrication"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "fd89e2fd-026e-41ef-8ce9-bff4cb839bf4")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -19383,7 +19011,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://datasheets.kyocera-avx.com/KGM_X7R.pdf"
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19417,19 +19045,7 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b74aacaa-746e-4e10-b6a4-7923b7a86369")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "MPN" "KGM21AR71C106KU"
+		(property "MPN" "CL21A106KAYNNNE"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19441,7 +19057,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KYOCERA AVX"
+		(property "Manufacturer" "Samsung Electro-Mechanics"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19465,7 +19081,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "478-KGM21AR71C106KUCT-ND"
+		(property "DigiKey" "1276-CL21A106KAYNNNECT-ND"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -19489,7 +19105,7 @@
 				)
 			)
 		)
-		(property "Voltage" "16V"
+		(property "Voltage" "25V"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -21585,18 +21201,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "PROVISIONAL physical package: choose exact manufacturer part before fabrication"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f7135781-dee9-4fbf-9f2d-078effab1cda")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "EEU-FM1E101H"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -23390,18 +22994,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "023ed10b-db11-4864-a9e2-681fa163f86f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT100K"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -23919,18 +23511,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "PROVISIONAL physical package: choose exact manufacturer part before fabrication"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b5f8b182-a8b7-4adb-9d13-a2fd696f5369")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -26697,18 +26277,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7e4984a2-93cb-4a26-ad12-385e7d13384e")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "1984617"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -27498,18 +27066,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "91483032-a740-4208-ba91-e38927877b9b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "JR2512X100E"
 			(at 0 0 270)
 			(layer "F.Fab")
@@ -27823,18 +27379,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "ee5416ad-ee90-4c67-8c88-ae7072003970")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -28748,18 +28292,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "51249465-af8b-466b-9682-03301edcbea4")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "CL10B224KB8NNNC"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -28977,18 +28509,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "3b7a6df6-3211-473f-abbc-230930f0b039")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -29711,18 +29231,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "10686153-f016-4a5f-be4b-6799aed88a85")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT10K0"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -29928,18 +29436,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d8b620b6-9a85-46bf-bc23-f37a3970a384")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30161,18 +29657,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4ff4f798-bf55-4388-afa4-0e8111dba6ea")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -30912,18 +30396,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "87dbc4dc-5149-4b51-b059-fe3087012c99")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "1984617"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -31291,18 +30763,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "60bdf142-844c-4a0b-9443-037656a610ba")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -31793,18 +31253,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "PROVISIONAL physical package: choose exact manufacturer part before fabrication"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "7022804f-c26c-47e3-8e30-c81805cf3e24")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -33392,18 +32840,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bcd634a7-1e4f-43ae-a95e-c04e0fcfe407")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "RC0603FR-072K2L"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -34232,18 +33668,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "6430f48e-2c1b-4dc8-98e5-a0ba8de55851")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(path "/f6736f7f-a886-45cd-a179-bb502f0835ac/70b82d51-7f77-432a-8b0f-1736e3c1da34")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
@@ -34338,18 +33762,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "861ba038-fe6a-4f69-a4a7-ddc82ada85f1")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "08f3b09b-82ff-4c22-95fd-5379018b11aa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -34663,18 +34075,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b8f4d8d3-f7b5-41e7-bb2f-84c261ed57d0")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT10K0"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -34884,18 +34284,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "22d21f1b-cbe8-4cf5-8e5f-491cb0f09a76")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT10K0"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -35101,18 +34489,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c52547b4-e55f-4fb6-ba9a-7f2608788474")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -35338,18 +34714,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a4d771f7-c3ed-41c3-b66d-03b278d6066c")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "C0805C684K5RACTU"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -35555,18 +34919,6 @@
 			(effects
 				(font
 					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "b2b82069-aa22-4e4a-80fe-c88960a36018")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
 				)
 			)
 		)
@@ -35996,18 +35348,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "4ba81301-4892-41f2-a4b2-7069e4c85664")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -36576,18 +35916,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Bel 0683G datasheet land pattern; hand-soldered (no JLC stock), excluded from the CPL"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "98a1003e-1580-49b9-a2be-09bfb2c498ba")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "0683G3150-01"
 			(at 0 0 180)
 			(layer "F.Fab")
@@ -36792,18 +36120,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "bb9984ea-bb57-4a9b-9e44-600752ab1935")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "RMCF0603FT10K0"
 			(at 0 0 0)
 			(layer "F.Fab")
@@ -36998,18 +36314,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "46496def-c451-4ca5-b8b9-f3176842860d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Selected PJ-102AH; pins 1 center-positive, 2 sleeve GND; unused switched contact 3 left unconnected; no PCB cutout"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "98bc4f5d-4b4b-42c7-83e0-6b54bacdde02")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -37438,18 +36742,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "19bdaa4c-e41f-4a96-9aa3-67c9ca6b3598")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -38368,18 +37660,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "8b096813-36f2-453e-9ed3-a44f198696db")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "M20-9990245"
 			(at 0 0 90)
 			(layer "F.Fab")
@@ -39173,18 +38453,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "1eb8d045-3ad4-45fd-bfa0-38a60cb548b2")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(path "/f6736f7f-a886-45cd-a179-bb502f0835ac/67fa29df-4b18-4db2-b5ec-86a45fea2ee8")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
@@ -39290,18 +38558,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Checked against JST S2B-XH-A (eXH.pdf), 2026-11-09"
-			(at 0 0 270)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f88ba0c6-8322-48be-a560-bed3dc6c2799")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)
@@ -40289,18 +39545,6 @@
 				)
 			)
 		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "18c7e48d-8d17-4ba2-aa21-dcc401d33142")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
 		(path "/f6736f7f-a886-45cd-a179-bb502f0835ac/081bce88-558a-4b4e-ba95-2b264c4b9108")
 		(sheetname "/Power/")
 		(sheetfile "power.kicad_sch")
@@ -40709,18 +39953,6 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c5f2bb11-4acf-47ad-9232-0417864af2c8")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Pin/pad map checked against selected device; assembly/layout review remains"
-			(at 0 0 180)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "41baabcc-11f4-4639-a050-e0831e6ff5c4")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -41268,18 +40500,6 @@
 			(effects
 				(font
 					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Footprint_Review" "Package mapping checked; exact purchased part still to confirm"
-			(at 0 0 90)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "aed5fd03-b200-4121-a4e6-0c682940f464")
-			(effects
-				(font
-					(size 1.27 1.27)
 					(thickness 0.15)
 				)
 			)

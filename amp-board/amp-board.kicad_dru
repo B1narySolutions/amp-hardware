@@ -1,7 +1,6 @@
 (version 1)
 
-# Min / default (opt) / max for tracks and vias. Board Setup holds the absolute minimums and the
-# net class widths; these rules add the upper limits. See "Design rules" in DESIGN.md.
+# Board Setup holds the minimums and the net class widths; these rules add ranges. The last matching rule wins.
 
 (rule "Signal track width"
 	(condition "A.Type == 'Track' && A.NetClass == 'Default' && A.NetName != 'GND'")
@@ -15,9 +14,7 @@
 	(condition "A.Type == 'Track' && A.NetClass == 'Power'")
 	(constraint track_width (min 0.5mm) (opt 1mm) (max 2mm)))
 
-# Neck-down at fine-pitch power pins. Inside the IC's courtyard a Power track defaults to the pad width,
-# so the router starts narrow at the pin. Switch to 1 mm once outside the courtyard.
-# These come after "Power track width" because the last matching rule wins.
+# Neck-downs at fine-pitch pins: the pad width inside the IC's courtyard, the class width outside it.
 (rule "Power neck-down at U1"
 	(condition "A.Type == 'Track' && A.NetClass == 'Power' && A.intersectsCourtyard('U1')")
 	(constraint track_width (min 0.3mm) (opt 0.5mm) (max 2mm)))
@@ -26,14 +23,12 @@
 	(condition "A.Type == 'Track' && A.NetClass == 'Power' && A.intersectsCourtyard('U2')")
 	(constraint track_width (min 0.2mm) (opt 0.25mm) (max 2mm)))
 
-# Only the two via sizes in the presets: 0.6/0.35 and 0.8/0.4. The capstone fab needs holes of at least 13 mil (0.33 mm).
 (rule "Via size"
 	(condition "A.Type == 'Via'")
 	(constraint via_diameter (min 0.6mm) (max 0.8mm))
 	(constraint hole_size (min 0.35mm) (max 0.4mm)))
 
-# Through-hole pads join copper zones with thermal-relief spokes so an iron can heat them (jack sleeves, GND pins
-# on J3/J6/J7, the Daisy sockets). SMD pads and vias stay solid. Applies to every zone, including ones added later.
+# So an iron can heat them.
 (rule "Thermal reliefs on through-hole pads"
 	(condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
 	(constraint zone_connection thermal_reliefs)
@@ -45,17 +40,16 @@
 	(constraint via_diameter (min 0.6mm) (opt 0.8mm) (max 0.8mm))
 	(constraint hole_size (min 0.35mm) (opt 0.4mm) (max 0.4mm)))
 
-# The ground pours stay 1 mm clear of the fiducials, so no copper shows inside their 2 mm mask openings.
+# No copper inside the fiducials' 2 mm mask openings.
 (rule "Fiducial pour clearance"
 	(condition "A.memberOfFootprint('FID*') && B.Type == 'Zone'")
 	(constraint clearance (min 1.0mm)))
 
-# Rev 3: the battery, PVCC, class D output and speaker nets (fused at 3.15 A, 1 oz outer copper).
+# Fused at 3.15 A, 1 oz outer copper.
 (rule "HighCurrent track width"
 	(condition "A.Type == 'Track' && A.NetClass == 'HighCurrent'")
 	(constraint track_width (min 0.5mm) (opt 1.5mm) (max 3mm)))
 
-# Neck-down at U101's 0.65 mm pitch pins (PVCC, OUT_P, OUT_N) and U103's SOT-23-6 supply pins.
 (rule "HighCurrent neck-down at U101"
 	(condition "A.Type == 'Track' && A.NetClass == 'HighCurrent' && A.intersectsCourtyard('U101')")
 	(constraint track_width (min 0.3mm) (opt 0.45mm) (max 3mm)))
@@ -63,3 +57,22 @@
 (rule "Power neck-down at U103"
 	(condition "A.Type == 'Track' && A.NetClass == 'Power' && A.intersectsCourtyard('U103')")
 	(constraint track_width (min 0.3mm) (opt 0.4mm) (max 2mm)))
+
+# In1 is the unbroken reference plane for the audio nets and switching nodes above it.
+(rule "In1 is solid ground"
+	(layer In1.Cu)
+	(condition "A.Type == 'Track'")
+	(constraint disallow track))
+
+# The class D's switching nodes: no vias, so no inner or bottom copper.
+(rule "Switching nodes stay on F.Cu"
+	(condition "A.NetName == '/Power/OUT_*' || A.NetName == '/Power/BS?L' || A.NetName == '/Power/BS?R'")
+	(constraint disallow via))
+(rule "No switching tracks on B.Cu"
+	(layer B.Cu)
+	(condition "A.NetName == '/Power/OUT_*' || A.NetName == '/Power/BS?L' || A.NetName == '/Power/BS?R'")
+	(constraint disallow track zone))
+(rule "No switching tracks on In2.Cu"
+	(layer In2.Cu)
+	(condition "A.NetName == '/Power/OUT_*' || A.NetName == '/Power/BS?L' || A.NetName == '/Power/BS?R'")
+	(constraint disallow track zone))
