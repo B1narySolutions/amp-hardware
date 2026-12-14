@@ -35,7 +35,7 @@ same net. What the schematic doesn't show is below.
 **Probe points and orientation**
 
 - U101: `OUT_P` = pins 27 + 29 (→ L101 → SPK+), `OUT_N` = pins 21 + 23 (→ L102 → SPK−). U103: CT open (20 ms); MR has a
-  90 kΩ internal pull-up
+  90 kΩ internal pull-up, and Q103 pulls it low when A1.26 (`SPK_OFF`) is high
 - U2 registers: 1 control (0xC0 = both outputs on, stereo), 2 volume and mutes (bits 7:6 mute, 5:0 volume; 0x35 =
   +0.1 dB), 4 version (bits 3:0 read 0010)
 - J101: 1 centre pin (+), 2 sleeve (GND), 3 switched contact (not connected). SW101: 1 from F101, 2 to Q101's drain
@@ -48,11 +48,11 @@ same net. What the schematic doesn't show is below.
 - JP101: 1 `+5V_RAW`, 2 `+5V`. JP102: 1 `+5V`, 2 C104 `+`. JP103: 1 `+5V_RAW`, 2 `+5V_DISPLAY`. JP104: 1 `+5V_DISPLAY`,
   2 C106 `+`. JP105: 1 `AMP_MR`, 2 GND
 - DFR0571 (U102, off-board): VIN+, GND, 5V OUT, GND. It isn't isolated: its two GND pads are one node
-- Test points: TP1 `HP_DETECT`, TP101 `VBAT_PROTECTED`, TP103 `AMP_PVCC`, TP104 `AMP_SDZ`, TP106 `+5V_RAW`, TP109
+- Test points: TP1 `HP_DETECT`, TP2 `LINE_OUT`, TP3 `LINE_REF`, TP4 `+5V`, TP5 `HP_5V`, TP6 `VREF`, TP101 `VBAT_PROTECTED`, TP103 `AMP_PVCC`, TP104 `AMP_SDZ`, TP106 `+5V_RAW`, TP109
   `AMP_FAULTZ`; TP102, TP105, TP107, TP108 GND
-- Other probe points: `BATT_SENSE` at C17 pad 1 (or A1.25); `HP_5V` at C21 pad 1 or C12 pad 1; `+5V` on the power sheet's
+- Other probe points: `BATT_SENSE` at C17 pad 1 (or A1.25); `HP_5V` at TP5, C21 pad 1 or C12 pad 1; `+5V` on the power sheet's
   side of FB101 at C105 pad 1; `AMP_AVCC` at C115 pad 1; GVDD at C110 pad 1; `AMP_GAIN` at R104 pad 1; `AMP_PG` at R110
-  pad 1; `AMP_MR` at JP105 pin 1; `SPK_MUTE` at R107 pad 2; U101's MUTE at C124 pad 1; `LINE_OUT`/`LINE_REF` at C108/C109
+  pad 1; `AMP_MR` at JP105 pin 1; `SPK_MUTE` at R107 pad 2; U101's MUTE at C124 pad 1; `LINE_OUT`/`LINE_REF` at TP2/TP3 or C108/C109
   pad 1 and U101's inputs at their pad 2; `OUT_P`/`OUT_N` at L101/L102 pad 1; the bootstrap pins at C117–C120 pad 1
   (`BSPR`, `BSNR`, `BSPL`, `BSNL`; pad 2 is the output); Q101's gate at R101 pad 1
 
@@ -65,7 +65,8 @@ depend on them.
 | JP102 / JP104 (optional bulk) | Open; C104 and C106 are DNP | None until C104/C106 are fitted (3D.2) |
 | JP105 (manual reset) | Open (shunted only in 3B and to clear a fault) | Shunted: SDZ held low, `AMP_MR` → GND 0 Ω, TP106 → GND ≈ 4.7 kΩ |
 | F101 | Bel 0683G3150-01, T3.15A SMD, soldered (no holder, no spare values) | None |
-| R105 | 0 Ω RC2512JK-070RL (2 A) | None |
+| R105 | 0 Ω JR2512X100E (metal, 100 A) | None |
+| R115 + C131, R116 + C132 (output damping) | Not fitted | 4C.3: less ringing and radio noise with them |
 | R106 (AVCC filter) | 10 Ω, 0603; no other values in the order | 1.31: TP103 → C115 pad 1 |
 | C108/C109 | 470 nF 25 V C0G, 1206 (GRM31C5C1E474JE01L); no spare pair in the order | None (4C.4 checks the 20 Hz loss) |
 | C121/C122 | 680 nF, 0805; no other pair in the order | 4C.4: filter corner 61 kHz; a 470 nF pair would move it to 73 kHz |
@@ -98,17 +99,17 @@ depend on them.
 
 | # | Check | Pass criteria |
 |---|---|---|
-| 0.1 | Clean flux residue; inspect every joint under magnification | No bridges (esp. U1, U2, U101, U103, Q2, Q102, D1–D5, D101, D102, D103), no cold/dull joints, no solder balls |
+| 0.1 | Clean flux residue; inspect every joint under magnification | No bridges (esp. U1, U2, U101, U103, Q2, Q102, Q103, D1–D5, D101, D102, D103), no cold/dull joints, no solder balls |
 | 0.2 | IC orientation and type | U1, U2, U101 and U103 pin-1 marks match the silkscreen; U1 = TLV9061, U2 = TPA6130A2 (TI RTJ, 4 × 4 mm), U101 = TPA3118D2, U103 = TPS3808EG50. A rotated U101 can't be found by resistance |
 | 0.3 | U2 (WQFN-20, 0.5 mm) | Every pin wetted at the package edge, part flat, no bridges. The exposed pad can't be seen; 1.6–1.8b and 4B check it electrically |
 | 0.4 | U101 (HTSSOP-32, 0.65 mm) | All 32 pins with fillets, part flat, no bridges. Exposed pad: solder visible in the back-side mask opening and its vias, none squeezed out toward the pins. The bridges that do damage at first power: 5–6 (1.45), 19–20 and 30–31 (PVCC on a bootstrap pin); 15–16 (SYNC to GND) can only be seen |
-| 0.5 | Q102 and Q2 | Q102 is the AO3401A, Q2 the 2N7002, each on the correct pads. Q2 in Q102's place leaves `+5V_RAW` dead; an AO3401A in Q2's place holds `SPK_MUTE` near 1 V |
+| 0.5 | Q102, Q2 and Q103 | Q102 is the AO3401A, Q2 and Q103 the 2N7002, each on the correct pads. Q2 in Q102's place leaves `+5V_RAW` dead; an AO3401A in Q2's place holds `SPK_MUTE` near 1 V, and in Q103's holds U103 in reset |
 | 0.6 | Q101 and D101 | Q101 is the IRF4905, legs in the holes the silkscreen marks, tab facing as drawn. D101's cathode band on the side the silkscreen marks (cathode on `VBAT_PROTECTED`) |
-| 0.7 | Polarised parts | C5 `+` to `+5V`. C111 and C112 `+` to PVCC (backwards they fail at first power). C104 and C106 not fitted (DNP). D102 and D103: cathode bands to the right (toward R105 and R106) |
-| 0.8 | Passive values vs BOM | Sheet 1: R1 (1M), R3/R4/R6/R7/R8/R9 (10k), R12/R17/R18/R19/R24/R34 (100k), R32/R33 (2.2k), R10 (3.3k), R5/R20 (470), R2/R11/R21/R30 (1k); C7 is the 1210 part; C2 (47 nF C0G), C12–C15 and C21 (10 µF) are 0805; C10/C11/C22/C23 (470 nF C0G) are 1206; R29 is 2.2 Ω; C1, C3, C4, C6, C9, C16–C20 are 0603; FB1 is the 0603 bead marked on its tape BLM18HG601 (not FB101/FB102's MPZ1608). Sheet 2: R101/R103/R107/R109/R112/R113 (10k), R114 (18k), R102 (100k 1 %), R104 (5.6k), R106 (10 Ω), R108/R110 (2.2k), R111 (100k), R105 (0 Ω 2512). The other resistors are 0603, often unmarked: take values from the tape (stage 1 catches R102/R103 swapped, a 10k for R106, R104). Ceramic caps aren't marked: fit C108/C109 (470 nF C0G, 1206), C121/C122 (680 nF), C117–C120 (220 nF), C110 (1 µF) and C103 (10 µF) straight from their tapes |
+| 0.7 | Polarised parts | C5 `+` to `+5V`. C111 and C112 `+` to PVCC (backwards they fail at first power). C104, C106, R115, R116, C131 and C132 not fitted (DNP). D102 and D103: cathode bands to the right (toward R105 and R106) |
+| 0.8 | Passive values vs BOM | Sheet 1: R1 (1M), R3/R4/R6/R7/R8/R9 (10k), R12/R17/R18/R19/R24/R34 (100k), R32/R33 (2.2k), R10 (3.3k), R5/R20 (470), R2/R11/R21/R30 (1k); C7 is the 1210 part; C2 (47 nF C0G), C12–C15 and C21 (10 µF) are 0805; C10/C11/C22/C23 (470 nF C0G) are 1206; R29 is 2.2 Ω; C1, C3, C4, C6, C9, C16–C20 are 0603; FB1 is the 0603 bead marked on its tape BLM18HG601 (not FB101/FB102's MPZ1608). Sheet 2: R101/R103/R107/R109/R112/R113 (10k), R114 (18k), R102 (100k 1 %), R104 (5.6k), R106 (10 Ω), R108/R110 (2.2k), R111/R117 (100k), R105 (0 Ω 2512). The other resistors are 0603, often unmarked: take values from the tape (stage 1 catches R102/R103 swapped, a 10k for R106, R104). Ceramic caps aren't marked: fit C108/C109 (470 nF C0G, 1206), C121/C122 (680 nF), C117–C120 (220 nF), C110 (1 µF), C103 and C128/C130 (10 µF), C127/C129 (1 nF) and C126 (100 nF) straight from their tapes |
 | 0.9 | F101 | The Bel 0683G3150-01 (marked "3.15A S G"), flat on its pads, both end terminations soldered with fillets, no solder bridging along the body. Record the part fitted |
 | 0.10 | Screw terminals J3, J102, J105, J107, SW101; JST header J106 | Seated flat, wire openings (J106's plug opening) facing the board edge, screws turn freely; the module's input cable plugs into J106 one way round and latches |
-| 0.11 | Silkscreen legends | GND/TX/RX (J3), BAT+/GND (J106), 5V/GND (J107), DISP/GND (J105), SPK+/SPK− (J102, SPK+ on pin 2, toward the rear), 12V IN (J101); each test point's net beside its reference (VBAT, PVCC, SDZ, FAULT, 5V RAW, HP DET, GND) |
+| 0.11 | Silkscreen legends | GND/TX/RX (J3), BAT+/GND (J106), 5V/GND (J107), DISP/GND (J105), SPK+/SPK− (J102, SPK+ on pin 2, toward the rear), 12V IN (J101); each test point's net beside its reference (VBAT, PVCC, SDZ, FAULT, 5V RAW, HP DET, LINE, REF, +5V, HP 5V, VREF, GND) |
 | 0.12 | Jumper headers | JP101–JP105 fitted, all shunts off. JP106–JP108 (back, left of U101) bridged in copper, none cut |
 | 0.13 | Daisy sockets | Both A1 1×20 sockets flush and parallel; Daisy inserts with moderate force, all pins engaged, USB connector on the correct end |
 | 0.14 | Jacks J1, J4, J2 and J101 | Fully seated, flush to the board edge, plugs insert/eject cleanly |
@@ -125,7 +126,7 @@ lower a reading, by an amount that depends on the meter's test voltage; the tabl
 - **The rails' 10.0 kΩ.** `+5V_RAW` and `+5V` are one node at DC (FB101), so every reading through either rail sees both
   rails' loads: (R6 + R7) ∥ (R18 + R19) ∥ (R109 + R110 + R111) ∥ (R112 + R114) = 20k ∥ 200k ∥ 112.2k ∥ 28k = 10.0 kΩ
   (15.6 kΩ without R112 + R114, 11.0 kΩ without R109–R111). `HP_5V` reads the same plus R29's 2.2 Ω.
-- **`VBAT_PROTECTED`** carries 200 µF (C111/C112) behind 110 kΩ (R102 + R103): its readings take a minute or two to settle.
+- **`VBAT_PROTECTED`** carries ≈ 220 µF (C111/C112, C128/C130) behind 110 kΩ (R102 + R103): its readings take a minute or two to settle.
 - **D102 and D103** join `AMP_SDZ` and `AMP_MUTE` to PVCC. In a row that measures from SDZ (TP104), MUTE (C124 pad 1),
   `SPK_MUTE` (R107 pad 2) or `AMP_PG` (R110 pad 1), put the **black** lead on that point and the red on the other, so the
   diode is reverse-biased. With the red lead there, the diode conducts into PVCC's 200 µF and the reading dips, then
@@ -161,6 +162,7 @@ lower a reading, by an amount that depends on the meter's test voltage; the tabl
 | 1.18 | A1.25 (`BATT_SENSE`) → GND, once C17 and C111/C112 charge | Climbs to ≈ 10 kΩ (R103), lower if U101's PVCC pins conduct | ≈ 100 kΩ = R102 and R103 swapped; open = R103 missing; ≈ 0 = C17 shorted |
 | 1.19 | A1.26 → anything | Open (A1.27 is `HP_SD`: see 1.8b) | Stray bridge |
 | 1.20 | A1.28 (`SPK_EN`) → GND; R107 pad 2 (`SPK_MUTE`) → GND | ≈ 100 kΩ (R17); ≈ 20 kΩ (R107, then the rails' 10.0 kΩ), less with U1/U2/U103's supply pins, never below 10 kΩ | R17 missing; below 10 kΩ = Q2 shorted (≈ 0), or an AO3401A fitted as Q2 (its body diode conducts) |
+| 1.20a | A1.26 (`SPK_OFF`) → GND | ≈ 100 kΩ (R117) | Open: R117 missing. ≈ 0: Q103 gate to source bridged |
 | 1.21 | J3.2 → A1.14; J3.3 → A1.15; A1.15 → GND | ≈ 10 kΩ (R8), ≈ 10 kΩ (R9), ≈ 100 kΩ (R24) | UART series resistors, RX pull-down |
 | 1.21a | A1.22 (`5V_SENSE`) → GND | ≈ 53 kΩ (R19 ∥ (R18 + the other 5 V loads)), less with U1/U2; not ≈ 0 Ω | R18/R19 missing or shorted |
 | 1.21b | A1.16 (`AUDIO_IN_1`) → U1.1 | ≈ 470 Ω (R20) | Open = R20 open; ≈ 0 Ω = shorted |
@@ -177,13 +179,13 @@ lower a reading, by an amount that depends on the meter's test voltage; the tabl
 | 1.26 | GND → R101 pad 1 (Q101 gate) | ≈ 10 kΩ (R101) | Open = R101 missing; ≈ 0 = gate bridged to GND |
 | 1.27 | R101 pad 1 → TP101 in diode mode, then reversed | ≈ 0.6–0.8 V (D101 forward); reversed: OL (a 12 V zener) | The two readings swapped: D101 backwards (VGS held at −0.7 V, Q101 off); ≈ 0 both ways: Q101's gate and source bridged |
 | 1.28 | R101 pad 1 → SW101.2 (gate–drain) | Not a short | Q101's G and D legs bridged |
-| 1.29 | TP101 → GND | Climbs over a minute or two to ≈ 110 kΩ (R102 + R103), lower if U101's PVCC pins conduct; never below 50 Ω | Short on the battery rail: C111/C112 (reversed?), C113/C114, U101's PVCC pins to its pad |
+| 1.29 | TP101 → GND | Climbs over a minute or two to ≈ 110 kΩ (R102 + R103), lower if U101's PVCC pins conduct; never below 50 Ω | Short on the battery rail: C111/C112 (reversed?), C113/C114, C127–C130, U101's PVCC pins to its pad |
 | 1.30 | TP101 → A1.25 (or C17 pad 1) | ≈ 100 kΩ (R102) | ≈ 10 kΩ = R102/R103 swapped; ≈ 30 kΩ = a 30k fitted for R102; open = R102 missing |
 | 1.31 | TP101 → TP103; TP103 → C115 pad 1 | < 1 Ω (R105); ≈ 10 Ω (R106) | R105 missing (PVCC would stay at 0 V: see "Powering rule"); ≈ 10 kΩ = a 10k fitted for R106 |
 | 1.32 | J107.1 → TP106 in diode mode, then reversed | ≈ 0.4–0.7 V (Q102's body diode); reversed: OL | ≈ 0 both ways: Q102 shorted (no reverse protection: don't run 2.14); OL both ways: Q102 missing or rotated; the two readings swapped: a 2N7002 fitted as Q102 |
 | 1.33 | Q102 pin 1 → GND | < 1 Ω | Q102's gate not at GND |
 | 1.34 | TP106 → C105 pad 1; TP106 → J105.1 (JP101 and JP103 open) | < 1 Ω each (FB101, FB102) | Open = a bead missing or cracked. With JP101/JP103 shunted these read 0 Ω whatever the beads are |
-| 1.35 | TP106 (`+5V_RAW`) → GND | ≈ 10.0 kΩ, as 1.1, less with U1/U2/U103's supply pins; never below 1 kΩ | Short on `+5V_RAW`: C103, C123, C105, C107, U103, or 1.1's list; ≈ 4.7 kΩ = a shunt left on JP105 (10.0 kΩ ∥ R113 ∥ U103's 90 kΩ); ≈ 15.6 kΩ = R112 or R114 open (1.39) |
+| 1.35 | TP106 (`+5V_RAW`) → GND | ≈ 10.0 kΩ, as 1.1, less with U1/U2/U103's supply pins; never below 1 kΩ | Short on `+5V_RAW`: C103, C123, C126, C105, C107, U103, or 1.1's list; ≈ 4.7 kΩ = a shunt left on JP105, or Q103 shorted (10.0 kΩ ∥ R113 ∥ U103's 90 kΩ); ≈ 15.6 kΩ = R112 or R114 open (1.39) |
 | 1.36 | R107 pad 2 → TP106; C124 pad 1 → R107 pad 2 | ≈ 10 kΩ (R107); ≈ 2.2 kΩ (R108) | R107/R108 open, or swapped with each other |
 | 1.37 | TP104 → TP106; R110 pad 1 → TP106 | ≈ 11 kΩ ((R110 + R109) ∥ (R111 + 11.0 kΩ)); ≈ 9.2 kΩ (R109 ∥ (R110 + R111 + 11.0 kΩ)) | ≈ 111 kΩ on the first = R109 or R110 open; ≈ 2.2 kΩ on the second = R109 and R110 swapped |
 | 1.38 | TP104 (SDZ) → GND | ≈ 19 kΩ (R111 ∥ (R110 + R109 + 11.0 kΩ)), less with U1/U2/U103's supply pins; never below 10 kΩ | ≈ 0 = U101 pins 1–2 (MODSEL, SDZ) bridged or C125 shorted |
@@ -302,6 +304,7 @@ current, 20 mA typical and 35 mA at most at 12 V (SLOS708G, no load or filter), 
 | 3C.6 | C108 pad 2, C109 pad 2 (U101's inputs) | ≈ 3 V each, within ≈ 0.1 V of each other; record both | One at 0 V: its cap shorted, or the pin bridged (1.44, 1.45) |
 | 3C.7 | J102.1, J102.2 (scope and DMM) | No switching (MUTE high: outputs Hi-Z). Record the DC | Switching: MUTE not reaching U101 pin 12 (R108, C124 joints) |
 | 3C.8 | **JP105 manual reset:** short JP105 for ≈ 1 s with the shunt, watching TP104 and TP109 | SDZ falls below 0.8 V within ≈ 4 ms (C125 through R110) and rises again ≈ 26 ms after the shunt comes off. TP109 stays high (≈ 3.2 V) | SDZ doesn't move: MR not reaching U103 pin 3 |
+| 3C.8a | **Shutdown from the Daisy pin:** pull A1.26 (`SPK_OFF`) to 3.3 V through 1 kΩ, watching TP104 and the supply current, then release | JP105 pin 1 < 0.2 V, TP104 < 0.8 V, and the current drops by 3C.2's U101 share. Both recover ≈ 26 ms after release | No change: Q103 or R117, A1.26's socket |
 | 3C.9 | **Power-off sequence:** same probes, trigger on TP103 falling, switch off at SW101 | `+5V_RAW` holds while PVCC falls, then falls with it once the DFR0571 drops out. SDZ goes low within ≈ 4 ms of `+5V_RAW` passing 4.65 V. MUTE (held up by C124) and SDZ (by C125) at most ≈ 0.35 V above PVCC as it falls: D103 and D102 clamp them. Record the times and the largest MUTE − PVCC and SDZ − PVCC | More than ≈ 0.4 V above PVCC: D102 or D103 missing or open (1.55). Record by how much and for how long (DESIGN.md "Power sequence") |
 | 3C.10 | Thermal after 5 min | U101 at most warm (muted); Q101, Q102 and the DFR0571 cool | |
 
@@ -445,6 +448,7 @@ before the display (6.14) or a loud speaker test (6.20, 6.21). Speaker tests go 
 | 6.8 | Headphones through a reset: 1 kHz into J1, headphones on J4, hold RESET, then release | J4 goes silent while RESET is held (codec clocks stopped) and the tone returns after boot. Note any click at each step |
 | 6.9 | `SPK_EN` toggled high/low | Q2 pin 1 follows. R107 pad 2 < 0.1 V while high, ≈ TP106 while low; C124 pad 1 follows within ≈ 6 ms. Record the high-state reading (Q2's gate drive from 3.3 V) |
 | 6.9a | Speaker fault seen by the firmware: dummy load, `SPK_EN` high, low level. Short TP109 to TP107 (GND) for ≈ 1 s, then repeat 4C.7's speaker short (firmware playing a low-level tone, limit 500 mA) and clear it with JP105 | No fault: pin 32 reads high (TP109 ≈ 3.2 V). TP109 shorted: the firmware reads pin 32 low and shows "speaker fault"; released: high again (harmless: R112 limits it to 0.5 mA). Speaker short: TP109 < 0.8 V, "speaker fault" shown until JP105 clears the latch, then high again. Record what the firmware shows |
+| 6.9b | `SPK_OFF` (pin 26) toggled by the firmware, speaker muted first | TP104 follows, inverted: < 0.8 V while `SPK_OFF` is high. No pop in the speaker either way with DESIGN.md's sequence. After a 4C.7 short, `SPK_OFF` high for 100 ms clears the fault as JP105 does |
 | 6.10 | Settings survive a hard power cut: change a setting on the display, wait for the debounce, pull the J101 plug, restore it | The setting is kept |
 | 6.11 | Wiring check before connecting the display and the speaker | J3 GND/TX/RX as labelled; J105 (DISP/GND) to the display's supply; J106/J107 as 3A.3; J102: speaker + to pin 2 (SPK+), − to pin 1, neither wire to GND or the chassis; the panel switch on SW101 |
 | 6.12 | `BATT_SENSE`: J101 at 9.0, 11.1 and 12.6 V, measuring TP101 each time | A1.25 and the ADC read TP101 / 11 (0.818, 1.009, 1.145 V) within ±1.8 %; the printed VBAT within ≈ 3 % of TP101 |
@@ -501,7 +505,7 @@ audible click and no spike more than ~10 dB above the recording's noise floor.
 | No `+5V_RAW` | The DFR0571 (3A), J107's wiring, Q102 (orientation, gate at GND, swapped with Q2) |
 | `+5V_RAW` fine, no `+5V` | FB101 (1.34), the `+5V` trace between the sheets (1.2) |
 | `VREF` not ≈ 2.5 V | R6/R7 values, C7 leakage/short |
-| SDZ stays low | `+5V_RAW` below 4.65 V; a shunt left on JP105; U103 pins 1–2 or 2–3 bridged; R109/R110 open |
+| SDZ stays low | `+5V_RAW` below 4.65 V; a shunt left on JP105; `SPK_OFF` (A1.26) high or Q103 shorted; U103 pins 1–2 or 2–3 bridged; R109/R110 open |
 | FAULTZ low (TP109 < 0.8 V, "speaker fault" on the display) | A latched fault. Over-current: J102 shorted or a wire to GND, C121/C122, an output pin (1.41, 1.53). DC detect: C108/C109, the input pins (3C.6). Over-temperature: U101's exposed pad. Clear with JP105 or a power cycle. Low with no fault and JP105 doesn't clear it: R112 open |
 | FAULTZ at 5 V instead of ≈ 3.2 V | R114 open or missing (1.39): Daisy pin 32 sees 5 V |
 | Speaker silent, FAULTZ high (≈ 3.2 V) | MUTE high (Q2, `SPK_EN`, R108/C124); SDZ (TP104); L101/L102; J102 wiring |

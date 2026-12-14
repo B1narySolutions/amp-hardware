@@ -144,8 +144,9 @@ A hung Daisy can loop its last audio buffer at full level, so every output must 
 - **F101 (Bel 0683G3150-01):** 3.15 A slow-blow SMD fuse, 125 V DC, 2 kA interrupting, melting I²t 16.9 A²s, 0.028 Ω cold
   (0683G datasheet). The switch-on surge into C111/C112 and the DFR0571 is estimated under 0.2 A²s. The board draws at
   most ≈ 2.4 A on peaks. It is soldered by hand (JLC has none) and isn't replaceable in a holder.
-- **`VBAT_PROTECTED`** feeds U101's PVCC through R105 (0 Ω 2512), the DFR0571 through J106, and the battery divider.
-- **Overvoltage:** the board survives 24 V on J101 (U101 26 V; C111, C112, C115 25 V), and the DFR0571 is rated to 28 V.
+- **`VBAT_PROTECTED`** feeds U101's PVCC through R105 (a 0 Ω 2512 metal jumper, sold as 100 A; an ordinary
+  thick-film 0 Ω 2512 is rated 2 A), the DFR0571 through J106, and the battery divider.
+- **Overvoltage:** the board survives 24 V on J101 (U101 26 V; C111, C112, C115, C128, C130 25 V), and the DFR0571 is rated to 28 V.
 
 ### 5 V supply and distribution
 - **The DFR0571** takes `VBAT_PROTECTED` from J106 and returns 5 V on J107 as `+5V_DFR`. DFRobot's datasheet
@@ -164,7 +165,11 @@ A hung Daisy can loop its last audio buffer at full level, so every output must 
 ### Supervisor, shutdown and mute
 - **U103** (TPS3808EG50, 4.65 V threshold, 20 ms delay) watches `+5V_RAW`. Its open-drain output (`AMP_PG`, R109 10k
   pull-up) drives `AMP_SDZ` through R110 (2.2k), with R111 (100k) to GND and C125 (1 µF). U101 stays shut down until the
-  5 V has been good for 20 ms. JP105 pulls MR low to force a reset, which also clears U101's fault latch.
+  5 V has been good for 20 ms. JP105 pulls MR low to force a reset, which also clears U101's fault latch. C126 (100 nF) is at
+  its supply pins; the rail's other capacitors are 40 mm away.
+- **`SPK_OFF`** (Daisy pin 26, GPIO19) turns on Q103 (2N7002), which pulls MR low like JP105: U101 shuts down (under
+  50 µA instead of 20 mA at 12 V, SLOS708G). R117 (100k) holds it low with the Daisy out or in reset, so U101 is then
+  enabled but muted through `SPK_EN`. MR has U103's 90 kΩ and R113 (10k) as pull-ups.
 - **FAULTZ** (R112 10k pull-up, R114 18k to GND, TP109): U101 latches off on an output short, overtemperature or DC at
   the output (TPA3118 datasheet, Table 4), until SDZ goes low. The divider puts its high level at `+5V_RAW` × 18/28
   (≈ 3.2 V; 3.05–3.54 V for 4.75–5.5 V) for Daisy pin 32, reached through R30 (1k) on sheet 1. With `+5V_RAW` off the pin
@@ -187,12 +192,16 @@ Pin 25 (PA7) is not 5 V tolerant; even 24 V on J101 puts only 2.2 V there.
 - **Gain 20 dB, master:** R104 (5.6k) from GAIN/SLV to GND (Table 1). Input impedance 60 kΩ ± 20 % per leg. Above 32 dB
   it drops to 9 kΩ.
 - **Inputs:** C108/C109 (470 nF C0G, matched): a 5.6 Hz high-pass. C0G keeps both legs matched and isn't microphonic.
-- **Supplies:** PVCC through R105, with C111/C112 (100 µF) and C113/C114 (100 nF) at the pin pairs; AVCC through R106
+- **Supplies:** PVCC through R105, with 1 nF, 100 nF and 10 µF ceramics at each PVCC pin pair (C127, C113, C128 at pins
+  31/32; C129, C114, C130 at 18/19), the 1 nF nearest (SLOS708G section 10.1), and a 100 µF electrolytic for each side
+  (C111, C112, both within ≈ 10 mm). The 10 µF parts are 25 V, so 24 V on J101 is their limit too. AVCC through R106
   (10 Ω) with C115/C116; GVDD with C110.
 - **Switching frequency:** AM0–AM2 to GND through JP106–JP108 (bridged in copper on the back): ≈ 400 kHz, near U2's
   charge pump. If a steady tone shows up with no signal, cut one jumper to move it (TEST_PLAN 4C.10).
 - **Output:** bootstrap caps C117–C120 (220 nF), then L101/L102 (10 µH) with C121/C122 (680 nF), ≈ 61 kHz, into J102
   (pin 2 SPK+, pin 1 SPK−). The output is bridged: neither speaker wire may be grounded.
+- **Damping pads, not fitted:** R115 + C131 from SPK+ to GND and R116 + C132 from SPK− (3.3 Ω + 10 nF, TI's values), for
+  a radio-noise or ringing problem found at bring-up.
 - **Levels:** full scale (≈ 0.97 Vrms after R11 into R12 and U101's input) becomes ≈ 9.7 Vrms, which clips on the battery (≈ 1.5 dB below full scale on a full pack,
   ≈ 4.5 dB near 9 V), so the firmware caps the speaker level about 5 dB down. ≈ 17 W into 4 Ω at clipping.
 - **Speakers:** a Jensen MOD10-50 or a Skar FSX10-4, 4 Ω, one at a time.
@@ -256,6 +265,9 @@ J3 is a 3-way screw terminal on the left edge: 1 GND, 2 TX, 3 RX. The display ta
 - **`SPK_EN` (pin 28):** a low output at start; high after the first audio callback; low while headphones are in.
 - **`HP_DETECT` (pin 23, PA3):** internal pull-up on, debounced, **low = headphones in**. Going in: ramp `AUDIO_OUT_2`
   down, then `SPK_EN` low. Coming out: `SPK_EN` high, then ramp up.
+- **`SPK_OFF` (pin 26):** a low output at start. To shut U101 down, take `SPK_EN` low, wait 20 ms, then `SPK_OFF` high; do
+  it with headphones in and when the firmware wants the amp off. To restart, `SPK_OFF` low, wait 200 ms (the 20 ms reset,
+  then C108/C109 charging) and only then `SPK_EN` high.
 - **`5V_SENSE` (pin 22):** longest ADC sample time; ≈ 2.4–2.5 V with `+5V` at 4.85–5.0 V.
   - Before starting audio, require more than 2.35 V (`+5V` ≥ 4.7 V) for 10 ms.
   - While running, sample it every block. Below 2.2 V, write silence from that block on and drive `HP_SD` low, until the
@@ -265,7 +277,8 @@ J3 is a 3-way screw terminal on the left edge: 1 GND, 2 TX, 3 RX. The display ta
   Volume word ≤ 0x35 until TEST_PLAN 8.8; Mute before changing modes and before `HP_SD` low. If a
   write gets no ACK, keep `HP_SD` low and report it. U2 inverts.
 - **`AMP_FAULTZ` (pin 32, D25, PA0):** an input with no pull, **low = speaker amp fault**, valid once `+5V` has been good
-  for 50 ms. On a fault: mute the speaker send, `SPK_EN` low, show it on the display. Never set pin 32 as an output.
+  for 50 ms. On a fault: mute the speaker send, `SPK_EN` low, show it on the display. Clear it only when the user asks: `SPK_OFF` high for
+  100 ms, then the restart above. Never retry on its own. Never set pin 32 as an output.
 - **`BATT_SENSE` (pin 25):** VBAT = 11 × V(pin 25); send the level to the display every few seconds and warn when low.
 - **Display UART:** 230400 baud or less; PB7's pull-up off; a line held low is "no display"; restart reception after a
   framing error. Volume and mute come from the display; ramp the changes.
@@ -281,8 +294,12 @@ Decisions the user accepted, with the reason.
 - **No 5 V alone on J107, ever: bench supply on J101 only.** With PVCC at 0 V and 5 V on `+5V_RAW`, D102 and D103 charge
   PVCC through R107–R110 to about 4.5 V, U101's minimum supply, with SDZ high, and it may start and stop. Normal power-up
   and power-down never get there, so the rule is procedural.
-- **FAULTZ latches** until a power cycle or JP105: a fault does no damage, and an automatic retry would pulse a shorted
+- **FAULTZ latches** until a power cycle, JP105 or `SPK_OFF`: a fault does no damage, and an automatic retry would pulse a shorted
   speaker wire. It is not tied to SDZ.
+- **The Daisy can shut U101 down,** not only mute it (`SPK_OFF`, 2026-12-14). It saves 20 mA with headphones in and lets
+  the display clear a fault. It defaults to enabled, so a Daisy that never drives pin 26 still gets a working speaker.
+- **ENIG finish** instead of lead-free HASL (2026-12-14): flat pads for U2 (0.5 mm pitch) and U101 (0.65 mm pitch).
+- **Test points on every rail and on both ends of the speaker send** (2026-12-14): the legacy audio board had none.
 - **J106 is a keyed JST XH header.** With two identical screw terminals side by side, the module's wire
   pairs could go in swapped, putting 12 V on everything on `+5V`. Still possible and accepted: J107's wires swapped, the
   input cable crimped backwards (TEST_PLAN 3A.3 and 3B.1 check for it), and J107 and J105 swapped (harmless).
@@ -326,7 +343,7 @@ Decisions the user accepted, with the reason.
 
 ### Stackup
 4 layers, 1.6 mm, JLC's JLC04161H-7628: 1 oz outer copper, 0.5 oz inner, 0.21 mm prepreg under each outer layer. Choose
-the same stackup on JLC's order page. Black mask, white silkscreen; the narrowest mask web is 0.20 mm (U101's pins).
+the same stackup on JLC's order page. **Choose ENIG** for the surface finish. Black mask, white silkscreen; the narrowest mask web is 0.20 mm (U101's pins).
 
 | Layer | Use |
 |---|---|
@@ -355,6 +372,9 @@ the same stackup on JLC's order page. Black mask, white silkscreen; the narrowes
 ### Outline, placement and routing
 - **100 × 78 mm,** 2 mm corner radius; the front panel is the bottom edge. Jacks on the front edge; the 5 V and display
   terminals together on the left edge; the battery entry along the rear edge; the speaker terminal on the right edge.
+- **Mounting holes** (M2.5, from the rear left corner): H4 (4, 4), H5 (71.3, 10.7) beside J101 and the switch, H1
+  (22.3, 41.5), H2 (96.5, 63.5), H3 (75, 74). The rear right corner itself is full (L101, J102), and the front left is
+  held by J1's nut.
 - **U2:** inputs toward its four C0G caps, outputs toward J4, charge-pump caps at their pins with no vias (TPA6130A2
   Layout Guidelines).
 - **Widths:** battery, PVCC, output and speaker paths 1.5 mm; 5 V nets 1.0 mm (0.6 mm on the smaller branches); signals

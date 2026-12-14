@@ -122,7 +122,7 @@ Two gates: a light one on every commit, a full one when the board is ordered.
   on the root sheet (ERC on `power.kicad_sch` alone reports its sheet pins as unconnected).
 - **Expected DRC warnings:** 29 `silk_edge_clearance` warnings from the edge-mounted connectors (J1, J2, J4, J102,
   J105, J106, J107, J3, SW101). Don't trim their footprints to clear them. The JLC recommended pass also flags the test
-  points' silk circles (0.14 mm from their pads, JLC prefers 0.15 mm), 71 texts under 1.0 mm (0.8 mm references and
+  points' silk circles (0.14 mm from their pads, JLC prefers 0.15 mm), 97 texts under 1.0 mm (0.8 mm references and
   legends in the dense areas) and U101's footprint silk over its own pad. All print fine. The JLC limits pass reports
   nothing else.
 - **Never power the amp board from 5 V alone on J107.** With the battery side off, the 5 V feeds PVCC through R107–R110

@@ -4659,6 +4659,241 @@
 					(fill
 						(type none))))
 			(embedded_fonts no))
+	
+		(symbol "Transistor_FET:2N7002"
+			(pin_names
+				(offset 0)
+				(hide yes))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Value" "2N7002"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes))
+					(justify left)))
+			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+				(at 5.08 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))
+					(justify left)))
+			(property "Description" "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "ki_keywords" "N-Channel Switching MOSFET"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27))))
+			(symbol "2N7002_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905)
+						(xy 0.254 -1.905))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.254 0)
+						(xy -2.54 0))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.762 2.286)
+						(xy 0.762 1.27))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.762 0.508)
+						(xy 0.762 -0.508))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.762 -1.27)
+						(xy 0.762 -2.286))
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 0.762 -1.778)
+						(xy 3.302 -1.778)
+						(xy 3.302 1.778)
+						(xy 0.762 1.778))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 1.016 0)
+						(xy 2.032 0.381)
+						(xy 2.032 -0.381)
+						(xy 1.016 0))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type outline)))
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy 2.54 1.778))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type outline)))
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type outline)))
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 2.54 0)
+						(xy 0.762 0))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 2.921 0.381)
+						(xy 3.683 0.381))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none)))
+				(polyline
+					(pts
+						(xy 3.302 0.381)
+						(xy 2.921 -0.254)
+						(xy 3.683 -0.254)
+						(xy 3.302 0.381))
+					(stroke
+						(width 0)
+						(type default))
+					(fill
+						(type none))))
+			(symbol "2N7002_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)))))
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.27 1.27))))
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27))))))
+			(embedded_fonts no))
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -5026,7 +5261,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC2512JK-070RL"
+		(property "MPN" "JR2512X100E"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5037,7 +5272,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "YAGEO"
+		(property "Manufacturer" "Ohmite"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5048,7 +5283,7 @@
 				)
 			)
 		)
-		(property "Purchase_Note" "2A jumper; low-current experiments only"
+		(property "Purchase_Note" "Metal jumper, 100 A. A thick-film 0R (RC2512) is only 2 A"
 			(at 0 0 0)
 			(hide yes)
 			(show_name no)
@@ -5059,7 +5294,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C189505"
+		(property "LCSC" "C2482350"
 			(at 45.72 213.36 0)
 			(hide yes)
 			(effects
@@ -5068,7 +5303,7 @@
 				)
 			)
 		)
-		(property "DigiKey" "YAG1232CT-ND"
+		(property "DigiKey" "273-JR2512X100ECT-ND"
 			(at 45.72 213.36 0)
 			(hide yes)
 			(effects
@@ -13245,7 +13480,7 @@
 	(label "AMP_PVCC" (at 111.76 213.36 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4fe35d46-53ca-4f10-b8f0-99e94cb3028e"))
 	(wire (pts (xy 130.81 213.36) (xy 165.1 213.36)) (stroke (width 0) (type default)) (uuid "efa8d79d-7450-4392-9209-f3f7c3cb2111"))
 	(label "AMP_AVCC" (at 165.1 213.36 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5d866ea9-4464-4d54-82af-48194a0a0142"))
-	(text "R105: 0R link. Remove R105 to isolate PVCC from VBAT_PROTECTED.\nC111, C112: bulk on the PVCC pour. C113, C114: at the PVCC pins.\nC115, C116: at the AVCC pin." (exclude_from_sim no) (at 20.32 231.14 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "3513576a-8142-4c4e-bac4-14848daf351f"))
+	(text "R105: 0R link. Remove R105 to isolate PVCC from VBAT_PROTECTED.\nC111, C112: bulk on the PVCC pour. C113, C114, C127-C130: at the PVCC pins.\nC115, C116: at the AVCC pin." (exclude_from_sim no) (at 20.32 231.14 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "3513576a-8142-4c4e-bac4-14848daf351f"))
 	(rectangle (start 187.96 91.44) (end 264.16 152.4) (stroke (width 0.254) (type dash)) (fill (type none)) (uuid "72dc025d-defd-41ee-9a0a-727ed4519d48"))
 	(text "OUTPUT FILTER" (exclude_from_sim no) (at 190.5 93.98 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "1a1abedb-5edd-473f-ae7c-d8c9e928dc45"))
 	(wire (pts (xy 201.93 104.14) (xy 199.39 104.14)) (stroke (width 0) (type default)) (uuid "6736d02d-cd88-4498-a252-05474ec7a99c"))
@@ -13260,7 +13495,7 @@
 	(wire (pts (xy 233.68 127) (xy 233.68 119.38)) (stroke (width 0) (type default)) (uuid "adb6bf1c-252b-4fab-bad1-1f29b74fd857"))
 	(wire (pts (xy 233.68 119.38) (xy 241.3 119.38)) (stroke (width 0) (type default)) (uuid "88538991-9620-43a5-8d45-f8fe1c96e389"))
 	(label "SPK+" (at 226.06 127 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "18659ad3-b082-4bd0-85ec-575bc01b1390"))
-	(text "LC filter: 10 µH, 680 nF, ≈ 61 kHz.\nJ102: 4 Ω speaker." (exclude_from_sim no) (at 193.04 140.97 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "be153a5e-b424-4998-b268-c7d969d4a692"))
+	(text "LC filter: 10 µH, 680 nF, ≈ 61 kHz.\nJ102: 4 Ω speaker.\nR115/C131, R116/C132: not fitted." (exclude_from_sim no) (at 193.04 140.97 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "be153a5e-b424-4998-b268-c7d969d4a692"))
 	(rectangle (start 187.96 154.94) (end 264.16 198.12) (stroke (width 0.254) (type dash)) (fill (type none)) (uuid "16bd8da2-99db-4bd7-a7a4-cf94c00d1591"))
 	(text "BATTERY MONITOR" (exclude_from_sim no) (at 190.5 157.48 0) (effects (font (size 2 2) (bold yes)) (justify left top)) (uuid "74f54fe4-d20a-432f-8b0f-54f94dbea1b3"))
 	(wire (pts (xy 205.74 176.53) (xy 205.74 180.34)) (stroke (width 0) (type default)) (uuid "8c181b23-68f4-47d4-aa88-e93aa4aa2db3"))
@@ -13307,7 +13542,8 @@
 	(wire (pts (xy 369.57 119.38) (xy 388.62 119.38)) (stroke (width 0) (type default)) (uuid "140ac0e3-beea-4645-b01a-670a47a220ae"))
 	(label "AMP_SDZ" (at 377.19 119.38 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "fd3645af-b08c-47dc-9e30-12ef1d5862b7"))
 	(no_connect (at 337.82 129.54) (uuid "bd0d6fa0-2b12-477c-9f4a-c6f0c80becab"))
-	(text "U103: holds U101 in shutdown\nuntil +5V_RAW is above 4.65 V\nfor 20 ms.\nR110, C125: SDZ delay.\nJP105: short to clear a fault.\nD102: holds SDZ near PVCC or below." (exclude_from_sim no) (at 345.44 133.35 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "b6b5d09c-1b63-40ab-a34c-dc9a855ed95f"))
+	(text "U103: holds U101 in shutdown\nuntil +5V_RAW is above 4.65 V\nfor 20 ms.\nR110, C125: SDZ delay.\nJP105: short to clear a fault. C126: at U103.\nD102: holds SDZ near PVCC or below." (exclude_from_sim no) (at 345.44 133.35 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "b6b5d09c-1b63-40ab-a34c-dc9a855ed95f"))
+	(hierarchical_label "SPK_OFF" (shape input) (at 278.13 185.42 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "59f07857-aac0-4137-9352-09fadd34d816"))
 	(hierarchical_label "SPK_MUTE" (shape input) (at 284.48 154.94 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "47cefede-282a-43a0-b3a4-583b89bec65b"))
 	(wire (pts (xy 284.48 154.94) (xy 308.61 154.94)) (stroke (width 0) (type default)) (uuid "840f40a1-e4b2-4825-9580-c2cd2082e9c8"))
 	(wire (pts (xy 297.18 147.32) (xy 297.18 144.78)) (stroke (width 0) (type default)) (uuid "6163af95-91ba-4be1-8e62-2d69fbe1c608"))
@@ -13926,6 +14162,231 @@
 		(property "Purchase_Note" "Wired to SW101. SPST toggle 5A 30VDC. Substitute for S301T ($15.78): same NKK S series, 12.5mm M12x1 panel hole and lever; rated 5A AC/DC instead of 20A DC; solder lugs, not screw terminals. NKK lists it obsolete; DigiKey still stocks it, but pick another for later builds" (at 388.62 222.25 0) (hide yes) (effects (font (size 1.27 1.27))))
 		
 		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "X109") (unit 1)))))
+	(wire (pts (xy 335.28 104.14) (xy 335.28 104.14)) (stroke (width 0) (type default)) (uuid "afd12bdc-1913-4a9c-b149-c5b54ecd10af"))
+	(wire (pts (xy 127 231.14) (xy 172.72 231.14)) (stroke (width 0) (type default)) (uuid "c08b60b6-b687-455f-bbd4-ede52d1bec87"))
+	(label "AMP_PVCC" (at 127 231.14 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "79be14f4-e115-40f5-bb71-83dedca39e6c"))
+	(label "SPK+" (at 238.76 127 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "bc6f6b40-b887-4469-a0c1-de2dc46ad20d"))
+	(label "SPK-" (at 251.46 127 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "c3849801-b56f-4c26-8641-211f85ce2291"))
+	(wire (pts (xy 278.13 185.42) (xy 284.48 185.42)) (stroke (width 0) (type default)) (uuid "6a194ecf-ff0e-489b-87ee-915674951375"))
+	(wire (pts (xy 292.1 180.34) (xy 292.1 175.26)) (stroke (width 0) (type default)) (uuid "69fdb530-a735-4288-aa7c-b2da3ecbeaba"))
+	(label "AMP_MR" (at 292.1 175.26 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "36160f4d-a7d0-458d-835d-b6751a21b07d"))
+	(text "SPK_OFF high: U101 in shutdown (headphones in),\nor clears a latched fault. R117: low in reset." (exclude_from_sim no) (at 307.34 200.66 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3e2c6aa3-3db4-4c76-bc57-238331140f7a"))
+	(junction (at 335.28 104.14) (diameter 0) (color 0 0 0 0) (uuid "efc7ef77-8c78-427d-b2f8-329fb05d3018"))
+	(junction (at 160.02 231.14) (diameter 0) (color 0 0 0 0) (uuid "4ba39cc0-653b-4098-9056-3b74b84f699e"))
+	(junction (at 134.62 231.14) (diameter 0) (color 0 0 0 0) (uuid "3bddcba9-2b89-442a-8a88-a999c101ee53"))
+	(junction (at 280.67 185.42) (diameter 0) (color 0 0 0 0) (uuid "d04d8d67-09e2-455a-b6b6-3aa12e91c847"))
+	(junction (at 147.32 231.14) (diameter 0) (color 0 0 0 0) (uuid "a40caa57-4d8d-48c5-9792-0daf6ee50154"))
+	(symbol (lib_id "Device:C") (at 335.28 107.95 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp no) (uuid "7d499d36-37d5-4f7d-ad87-5687a1aedcab")
+		(property "Reference" "C126" (at 327.03 106.68 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "100nF" (at 327.03 109.22 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 336.245 111.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 335.28 107.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 335.28 107.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "C0603C104K5RACTU" (at 335.28 107.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "KEMET" (at 335.28 107.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "399-C0603C104K5RACTUCT-ND" (at 335.28 107.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C14663" (at 335.28 107.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Voltage" "50V" (at 335.28 107.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "749bef4d-cca8-47ee-9578-4387815c1a36")) (pin "2" (uuid "a0aec7ac-8f78-48e7-83df-f583416aff10"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "C126") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 335.28 111.76 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "0d6135e2-3179-48d9-ae90-35477aa6d659")
+		(property "Reference" "#PWR56" (at 335.28 118.11 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 335.28 115.57 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 335.28 111.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 335.28 111.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 335.28 111.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "c1b6dc2d-1651-4ec7-9a72-6bc5892533e6"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "#PWR56") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 134.62 234.95 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp no) (uuid "cc628a88-8563-4aa8-975f-3e23dfe35737")
+		(property "Reference" "C127" (at 135.255 232.41 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1nF" (at 135.255 237.49 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 135.585 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 134.62 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 134.62 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL10C102JB8NNNC" (at 134.62 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 134.62 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "1276-1091-1-ND" (at 134.62 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C163508" (at 134.62 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Voltage" "50V" (at 134.62 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "8fb46e1b-4058-4040-a43e-631c8b1aed89")) (pin "2" (uuid "831837c2-b890-4887-b358-254aecc2ff2a"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "C127") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 134.62 238.76 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "441293d9-8967-4523-bfed-7a382d8f956c")
+		(property "Reference" "#PWR57" (at 134.62 245.11 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 134.62 242.57 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 134.62 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 134.62 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 134.62 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "f500529a-d99b-43f5-8f09-be89d0dbbf3a"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "#PWR57") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 147.32 234.95 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp no) (uuid "db8418a4-9181-4350-809f-de8203f45215")
+		(property "Reference" "C128" (at 147.955 232.41 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10uF" (at 147.955 237.49 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 148.285 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 147.32 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 147.32 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL21A106KAYNNNE" (at 147.32 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 147.32 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "1276-CL21A106KAYNNNECT-ND" (at 147.32 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C15850" (at 147.32 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Voltage" "25V" (at 147.32 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "71e1aab7-7358-4bba-ba1e-f5d3452a55fa")) (pin "2" (uuid "0b00e8cb-5b73-4409-92d1-32a3f96e45ac"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "C128") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 147.32 238.76 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "d46c7d59-3afd-45e6-8a03-15ec85e901d5")
+		(property "Reference" "#PWR58" (at 147.32 245.11 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 147.32 242.57 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 147.32 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 147.32 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 147.32 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "0bf13983-3e1d-4798-858a-40f9b31cb469"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "#PWR58") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 160.02 234.95 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp no) (uuid "c26e012a-a7a6-4618-a9f5-129a3499be27")
+		(property "Reference" "C129" (at 160.655 232.41 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "1nF" (at 160.655 237.49 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 160.985 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 160.02 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 160.02 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL10C102JB8NNNC" (at 160.02 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 160.02 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "1276-1091-1-ND" (at 160.02 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C163508" (at 160.02 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Voltage" "50V" (at 160.02 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "a8eb60ec-360e-401f-a6c2-4994c85b0109")) (pin "2" (uuid "33c5bf90-ca25-477a-9592-4eff4fd43d3b"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "C129") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 160.02 238.76 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "1eb69a0c-72e2-4177-b014-2cec10e3e4ec")
+		(property "Reference" "#PWR59" (at 160.02 245.11 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 160.02 242.57 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 160.02 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 160.02 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 160.02 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "f38a03bf-121d-442b-93dd-5d98854f8e81"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "#PWR59") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 172.72 234.95 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp no) (uuid "1c703c4a-a130-418f-bd53-ca5aa0aea38b")
+		(property "Reference" "C130" (at 173.355 232.41 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10uF" (at 173.355 237.49 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 173.685 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 172.72 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 172.72 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL21A106KAYNNNE" (at 172.72 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 172.72 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "1276-CL21A106KAYNNNECT-ND" (at 172.72 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C15850" (at 172.72 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Voltage" "25V" (at 172.72 234.95 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "f7e80c57-e3ed-494a-884e-2d61f373a7a6")) (pin "2" (uuid "9c435165-6f8d-4eac-bace-7530dc2284ea"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "C130") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 172.72 238.76 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9019fed7-02d0-46c9-b3ea-77397884f010")
+		(property "Reference" "#PWR60" (at 172.72 245.11 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 172.72 242.57 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 172.72 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 172.72 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 172.72 238.76 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "45aed4d0-050c-4a75-8ba3-f123df500c51"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "#PWR60") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 238.76 130.81 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp yes) (uuid "898219ae-9775-4ed5-88b2-51eb0379d4a5")
+		(property "Reference" "R115" (at 241.3 129.54 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "3.3" (at 241.3 132.08 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 236.982 130.81 90) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 238.76 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 238.76 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "RC0603FR-073R3L" (at 238.76 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "YAGEO" (at 238.76 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "13-RC0603FR-073R3LCT-ND" (at 238.76 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C137725" (at 238.76 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "2bfe55be-2d6a-485e-b5f3-d151cb78d1ef")) (pin "2" (uuid "42c8a887-31ad-4979-abf0-5ff43a3fa7a6"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "R115") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 238.76 138.43 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp yes) (uuid "253e0e2c-7ec9-4ec1-a839-90bfa6614077")
+		(property "Reference" "C131" (at 239.395 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10nF" (at 239.395 140.97 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 239.725 142.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 238.76 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 238.76 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL10B103KB8NNNC" (at 238.76 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 238.76 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "1276-1009-1-ND" (at 238.76 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C1589" (at 238.76 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Voltage" "50V" (at 238.76 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "022b5e43-1ecf-415a-9a5e-7ff9ace78451")) (pin "2" (uuid "7845a103-1b8a-4278-b07a-c182eef0dd3e"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "C131") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 238.76 142.24 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "a6636a0b-334a-45d9-a0e7-79de6649d76f")
+		(property "Reference" "#PWR61" (at 238.76 148.59 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 238.76 146.05 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 238.76 142.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 238.76 142.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 238.76 142.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "8e36d66e-542f-4967-a68a-888b30e480bc"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "#PWR61") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 251.46 130.81 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp yes) (uuid "3f5d4027-542f-4777-bbd3-8283bf832ea6")
+		(property "Reference" "R116" (at 254 129.54 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "3.3" (at 254 132.08 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 249.682 130.81 90) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 251.46 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 251.46 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "RC0603FR-073R3L" (at 251.46 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "YAGEO" (at 251.46 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "13-RC0603FR-073R3LCT-ND" (at 251.46 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C137725" (at 251.46 130.81 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "aa195b1d-9914-4ab8-98b9-d564a67cc55f")) (pin "2" (uuid "e9136d41-0457-4e4a-ba5e-95d7e35afd70"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "R116") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 251.46 138.43 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp yes) (uuid "3a588484-495c-4592-8bf4-2e632a4d7093")
+		(property "Reference" "C132" (at 252.095 135.89 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "10nF" (at 252.095 140.97 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 252.425 142.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 251.46 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 251.46 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "CL10B103KB8NNNC" (at 251.46 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Samsung Electro-Mechanics" (at 251.46 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "1276-1009-1-ND" (at 251.46 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C1589" (at 251.46 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Voltage" "50V" (at 251.46 138.43 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "684e6f4d-91f0-4541-b93f-3ff315571cbc")) (pin "2" (uuid "29293cb3-fe18-4bab-b5a5-55bb9fdb8981"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "C132") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 251.46 142.24 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "dea9b269-4c8a-4072-830f-dbff2af97208")
+		(property "Reference" "#PWR62" (at 251.46 148.59 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 251.46 146.05 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 251.46 142.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 251.46 142.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 251.46 142.24 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "ab9919a4-c0de-4165-8216-a91c45068020"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "#PWR62") (unit 1)))))
+	(symbol (lib_id "Transistor_FET:2N7002") (at 289.56 185.42 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp no) (uuid "addbd9e8-8721-45ef-9947-b34c99aaaaf5")
+		(property "Reference" "Q103" (at 283.21 177.8 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "2N7002" (at 283.21 180.34 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 294.64 187.325 0) (hide yes) (effects (font (size 1.27 1.27) (italic yes)) (justify left)))
+		(property "Datasheet" "~" (at 294.64 189.23 0) (hide yes) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Description" "" (at 289.56 185.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "2N7002NXAKR" (at 289.56 185.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Nexperia USA Inc." (at 289.56 185.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "1727-8643-1-ND" (at 289.56 185.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C551416" (at 289.56 185.42 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "796175ef-b844-4a88-a6ec-63cb087e630d")) (pin "2" (uuid "3f3d90f4-5d6e-4a7a-b421-54996cf3c8a2")) (pin "3" (uuid "bdcf0a9b-8b62-4729-8b88-5c59577e60c7"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "Q103") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 292.1 190.5 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "52828c6c-946a-4858-83fc-4bba028f8feb")
+		(property "Reference" "#PWR63" (at 292.1 196.85 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 292.1 194.31 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 292.1 190.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 292.1 190.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 292.1 190.5 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "0106b003-437e-4a3c-93f0-375057e9feca"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "#PWR63") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 280.67 189.23 0) (unit 1) (exclude_from_sim no) (in_bom yes) (in_pos_files yes) (on_board yes) (dnp no) (uuid "a313e3ff-833a-463d-8e90-938e333a85d6")
+		(property "Reference" "R117" (at 273.05 189.23 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "100k" (at 273.05 191.77 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 278.892 189.23 90) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "~" (at 280.67 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 280.67 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "MPN" "RMCF0603FT100K" (at 280.67 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Manufacturer" "Stackpole Electronics Inc" (at 280.67 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "DigiKey" "RMCF0603FT100KCT-ND" (at 280.67 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "LCSC" "C25803" (at 280.67 189.23 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "416cd002-f0a6-479f-9b0c-edb0aa268ff7")) (pin "2" (uuid "70da7b13-96f6-4660-b3f5-15f18bc2a94c"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "R117") (unit 1)))))
+	(symbol (lib_id "power:GND") (at 280.67 193.04 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "9cddb12e-6aec-4299-9d57-7684b5aa1f7c")
+		(property "Reference" "#PWR64" (at 280.67 199.39 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Value" "GND" (at 280.67 196.85 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 280.67 193.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Datasheet" "" (at 280.67 193.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Description" "" (at 280.67 193.04 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(pin "1" (uuid "71b82b6a-095b-497f-a62c-785e44f35a90"))
+		(instances (project "amp-board" (path "/94ecceca-f8ce-4e68-9c84-99ac5115dfb9/f6736f7f-a886-45cd-a179-bb502f0835ac" (reference "#PWR64") (unit 1)))))
 	(embedded_fonts no)
 	(symbol
 		(lib_id "Connector:TestPoint")
