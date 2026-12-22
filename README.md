@@ -2,12 +2,6 @@
 
 The circuit board for our capstone guitar amp, designed in KiCad 10.
 
-The amp board (top, then bottom seen from below):
-
-![Amp board, top](amp-board/render/top.png)
-
-![Amp board, bottom](amp-board/render/bottom.png)
-
 ## The amp board
 
 One 4-layer, 100 × 78 mm board, in `amp-board/`. It holds the Daisy Seed3 that does the audio processing, the guitar and
