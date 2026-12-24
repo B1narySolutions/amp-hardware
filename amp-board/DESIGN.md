@@ -79,7 +79,8 @@ Power states: on; Daisy out; USB only; off while a guitar or phone still plays; 
 - **`BATT_SENSE` (pin 25):** VBAT = 11 × V(pin 25). Warn when low.
 - **Display UART:** 230400 baud or less (10k in series with the line's capacitance); PB7's pull-up off; a line held low is
   "no display"; restart reception after a framing error.
-- **AUX:** mix `AUDIO_IN_2` in after the amp model and cabinet EQ, with 22 dB of make-up gain.
+- **AUX:** mix `AUDIO_IN_2` in after the amp model and cabinet EQ, with up to 22 dB of make-up gain, set by the
+  display's AUX volume. The default is about 18 dB, where a 2 Vrms source just reaches full scale.
 - **Settings:** save when they change (debounced), not at shutdown. The power switch can cut the power at any time.
 
 ## Decisions
