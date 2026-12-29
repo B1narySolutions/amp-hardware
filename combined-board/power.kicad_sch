@@ -3292,6 +3292,181 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635)
+						(xy -1.905 1.27)
+						(xy -1.27 1.27)
+						(xy -1.27 -1.27)
+						(xy -0.635 -1.27)
+						(xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27)
+						(xy 1.27 -1.27)
+						(xy -1.27 0)
+						(xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0)
+						(xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:LED"
 			(pin_numbers
 				(hide yes)
@@ -3847,16 +4022,16 @@
 		(uuid "acd89453-c69c-5692-b3e9-d0f7c97a44d5")
 	)
 	(junction
-		(at 297.18 233.68)
+		(at 317.5 233.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2dbdfb04-50cb-531a-8c1b-c994355632c3")
+		(uuid "6d493181-2f45-54c7-ac32-5984989ae940")
 	)
 	(junction
-		(at 312.42 233.68)
+		(at 332.74 233.68)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "29eceec3-d96e-5c28-9326-0d62a6a2f527")
+		(uuid "f9064c29-f42b-56ed-aa1b-f6d84ea1354e")
 	)
 	(junction
 		(at 68.58 58.42)
@@ -4793,35 +4968,46 @@
 	(wire
 		(pts
 			(xy 283.21 233.68)
-			(xy 327.66 233.68)
+			(xy 298.45 233.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8dc317f7-7514-5a3a-ad76-c8709b4bd3ab")
+		(uuid "dd682ef8-a617-514c-80da-daf53ae22197")
 	)
 	(wire
 		(pts
-			(xy 297.18 233.68)
-			(xy 297.18 240.03)
+			(xy 306.07 233.68)
+			(xy 347.98 233.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "cb293eb2-2c66-5b68-b2a2-bcf2e061c939")
+		(uuid "b32de4b7-c298-585a-aabf-6752d19b535e")
 	)
 	(wire
 		(pts
-			(xy 312.42 233.68)
-			(xy 312.42 240.03)
+			(xy 317.5 233.68)
+			(xy 317.5 240.03)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6d05de7c-a470-5b49-961c-63ba93633400")
+		(uuid "2daffeed-9057-5749-9255-ab6c17c29c9b")
+	)
+	(wire
+		(pts
+			(xy 332.74 233.68)
+			(xy 332.74 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3bedb4b-f954-59df-a6ff-e24319212082")
 	)
 	(wire
 		(pts
@@ -5082,7 +5268,7 @@
 		)
 		(uuid "ea198c20-32b5-548a-a1e5-70f5c9602619")
 	)
-	(text "Vout = 1.0 V x (30k + 7.5k)/7.5k = 5.0 V.   EN: starts above 8.1 V, stops below 7.5 V.\nAMP_READY (open drain) holds the speaker amp off until 5 V is good and drops it first at power-off."
+	(text "Vout = 1.0 V x (30k + 7.5k)/7.5k = 5.0 V.   EN: starts above 8.1 V, stops below 7.5 V.\n2.2 uH (datasheet Table 9-2) keeps it at 1.4 MHz down to about 0.25 A; 4.7 uH would leave it at about 0.5 A.\nAMP_READY (open drain) holds the speaker amp off until 5 V is good and drops it first at power-off."
 		(exclude_from_sim no)
 		(at 35.56 223.52 0)
 		(effects
@@ -5140,9 +5326,19 @@
 			)
 		)
 	)
+	(label "DISP_F"
+		(at 287.02 233.68 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b53fc80a-70b4-5f34-b833-07320902a5f1")
+	)
 	(global_label "+5V_DISP"
 		(shape bidirectional)
-		(at 327.66 233.68 0)
+		(at 347.98 233.68 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -5150,9 +5346,9 @@
 			)
 			(justify left)
 		)
-		(uuid "871b4608-57b6-5068-8ed7-ef253d140657")
+		(uuid "5c9d60b5-74fc-5f10-be9b-e1680a65c028")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 327.66 233.68 0)
+			(at 347.98 233.68 0)
 			(hide yes)
 			(effects
 				(font
@@ -5160,6 +5356,17 @@
 				)
 			)
 		)
+	)
+	(text "D103 stops a computer on the touchscreen's USB port\nfrom feeding this board, and the reverse."
+		(exclude_from_sim no)
+		(at 330.2 218.44 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+			)
+			(justify left top)
+		)
+		(uuid "93bff856-3013-53df-8e39-fdf366003445")
 	)
 	(text "+5VA: op-amp and headphone amp"
 		(exclude_from_sim no)
@@ -9508,7 +9715,7 @@
 				)
 			)
 		)
-		(property "Value" "4.7uH"
+		(property "Value" "2.2uH"
 			(at 157.48 182.88 90)
 			(effects
 				(font
@@ -9543,7 +9750,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C408447"
+		(property "LCSC" "C408445"
 			(at 157.48 185.42 90)
 			(hide yes)
 			(effects
@@ -9552,7 +9759,7 @@
 				)
 			)
 		)
-		(property "MPN" "MWSA0603S-4R7MT"
+		(property "MPN" "MWSA0603S-2R2MT"
 			(at 157.48 185.42 90)
 			(hide yes)
 			(effects
@@ -11878,16 +12085,16 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 297.18 243.84 0)
+		(lib_id "Device:D_Schottky")
+		(at 302.26 233.68 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c0240a69-bece-5ea9-8eaa-9e6297b02bdb")
-		(property "Reference" "C118"
-			(at 299.72 242.57 0)
+		(uuid "50ac3f9f-ff72-5bc4-8f3c-a8212f97b315")
+		(property "Reference" "D103"
+			(at 302.26 236.88 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11895,8 +12102,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "22uF"
-			(at 299.72 245.11 0)
+		(property "Value" "SS34"
+			(at 302.26 239.28 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11904,8 +12111,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 297.18 243.84 0)
+		(property "Footprint" "Diode_SMD:D_SMA"
+			(at 302.26 233.68 0)
 			(hide yes)
 			(effects
 				(font
@@ -11915,7 +12122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 243.84 0)
+			(at 302.26 233.68 0)
 			(hide yes)
 			(effects
 				(font
@@ -11925,7 +12132,109 @@
 			)
 		)
 		(property "Description" ""
-			(at 297.18 243.84 0)
+			(at 302.26 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "LCSC" "C8678"
+			(at 302.26 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "MPN" "SS34"
+			(at 302.26 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Manufacturer" "MDD"
+			(at 302.26 233.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "1"
+			(uuid "ff5dcbca-193d-556b-b489-426f7a4df1a9")
+		)
+		(pin "2"
+			(uuid "ef8f960c-906c-5167-a250-04926b47abf7")
+		)
+		(instances
+			(project "combined-board"
+				(path "/dc88ba05-7493-5a36-9cf8-d070ca0af3fb/c8e186bb-58bf-5911-9530-7ea824bd006f"
+					(reference "D103")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 317.5 243.84 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c0240a69-bece-5ea9-8eaa-9e6297b02bdb")
+		(property "Reference" "C118"
+			(at 320.04 242.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF"
+			(at 320.04 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 317.5 243.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" ""
+			(at 317.5 243.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" ""
+			(at 317.5 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -11935,7 +12244,7 @@
 			)
 		)
 		(property "LCSC" "C12891"
-			(at 297.18 243.84 0)
+			(at 317.5 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -11945,7 +12254,7 @@
 			)
 		)
 		(property "MPN" "CL31A226KAHNNNE"
-			(at 297.18 243.84 0)
+			(at 317.5 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -11955,7 +12264,7 @@
 			)
 		)
 		(property "Manufacturer" "Samsung Electro-Mechanics"
-			(at 297.18 243.84 0)
+			(at 317.5 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -11965,7 +12274,7 @@
 			)
 		)
 		(property "Rating" "25V"
-			(at 297.18 243.84 0)
+			(at 317.5 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -11991,7 +12300,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 297.18 247.65 0)
+		(at 317.5 247.65 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -11999,7 +12308,7 @@
 		(dnp no)
 		(uuid "a850c812-55f0-550b-8cfb-bc608831095a")
 		(property "Reference" "#PWR235"
-			(at 297.18 244.65 0)
+			(at 317.5 244.65 0)
 			(hide yes)
 			(effects
 				(font
@@ -12008,7 +12317,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 297.18 251.45 0)
+			(at 317.5 251.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12016,7 +12325,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 297.18 247.65 0)
+			(at 317.5 247.65 0)
 			(hide yes)
 			(effects
 				(font
@@ -12025,7 +12334,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 297.18 247.65 0)
+			(at 317.5 247.65 0)
 			(hide yes)
 			(effects
 				(font
@@ -12034,7 +12343,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 297.18 247.65 0)
+			(at 317.5 247.65 0)
 			(hide yes)
 			(effects
 				(font
@@ -12056,7 +12365,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 312.42 243.84 0)
+		(at 332.74 243.84 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -12064,7 +12373,7 @@
 		(dnp no)
 		(uuid "a6e22b18-8462-5ebb-8216-c9ff4fe9a4c6")
 		(property "Reference" "C119"
-			(at 314.96 242.57 0)
+			(at 335.28 242.57 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12073,7 +12382,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 314.96 245.11 0)
+			(at 335.28 245.11 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12082,7 +12391,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 312.42 243.84 0)
+			(at 332.74 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -12092,7 +12401,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 312.42 243.84 0)
+			(at 332.74 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -12102,7 +12411,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 312.42 243.84 0)
+			(at 332.74 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -12112,7 +12421,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 312.42 243.84 0)
+			(at 332.74 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -12122,7 +12431,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 312.42 243.84 0)
+			(at 332.74 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -12132,7 +12441,7 @@
 			)
 		)
 		(property "Manufacturer" "YAGEO"
-			(at 312.42 243.84 0)
+			(at 332.74 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -12142,7 +12451,7 @@
 			)
 		)
 		(property "Rating" "50V"
-			(at 312.42 243.84 0)
+			(at 332.74 243.84 0)
 			(hide yes)
 			(effects
 				(font
@@ -12168,7 +12477,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 312.42 247.65 0)
+		(at 332.74 247.65 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -12176,7 +12485,7 @@
 		(dnp no)
 		(uuid "a442290a-30a0-5b9d-a81e-883bb940f2f3")
 		(property "Reference" "#PWR236"
-			(at 312.42 244.65 0)
+			(at 332.74 244.65 0)
 			(hide yes)
 			(effects
 				(font
@@ -12185,7 +12494,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 312.42 251.45 0)
+			(at 332.74 251.45 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12193,7 +12502,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 312.42 247.65 0)
+			(at 332.74 247.65 0)
 			(hide yes)
 			(effects
 				(font
@@ -12202,7 +12511,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 312.42 247.65 0)
+			(at 332.74 247.65 0)
 			(hide yes)
 			(effects
 				(font
@@ -12211,7 +12520,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 312.42 247.65 0)
+			(at 332.74 247.65 0)
 			(hide yes)
 			(effects
 				(font
