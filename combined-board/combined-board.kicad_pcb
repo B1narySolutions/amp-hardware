@@ -5638,9 +5638,9 @@
 			(uuid "36e4f151-9b0a-45ba-948e-bc4a06edaff1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Module.3dshapes/Electrosmith_Daisy_Seed.step"
+		(model "${KIPRJMOD}/lib/3dmodels/Daisy_Seed3_standin.step"
 			(offset
-				(xyz 0 0 8.5)
+				(xyz 0 0 0)
 			)
 			(scale
 				(xyz 1 1 1)
@@ -9318,7 +9318,7 @@
 			(uuid "5f51074b-228c-4e4d-8b5a-72ceb3869728")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Audio.3dshapes/Jack_3.5mm_CUI_SJ1-3535NG_Horizontal.step"
+		(model "${KIPRJMOD}/lib/3dmodels/SameSky_SJ1-3535NG_standin.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11133,7 +11133,7 @@
 			(uuid "f8b453b1-2a81-4427-8525-df66dda72844")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuseholder_Littelfuse_Nano2_154x.step"
+		(model "${KIPRJMOD}/lib/3dmodels/Littelfuse_154_standin.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14222,7 +14222,7 @@
 			(uuid "bbf7c228-50ce-4d08-a9e1-f4739e458d6c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_BarrelJack.3dshapes/BarrelJack_CUI_PJ-102AH_Horizontal.step"
+		(model "${KIPRJMOD}/lib/3dmodels/SameSky_PJ-102AH_standin.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17162,7 +17162,7 @@
 			(uuid "8938ece9-c30c-46f2-af72-9c32ea7169d9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm.step"
+		(model "${KICAD10_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.41x3.81mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20712,7 +20712,7 @@
 			(uuid "484e9754-133b-4dbb-92e3-df855f4927ae")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Audio.3dshapes/Jack_3.5mm_CUI_SJ1-3533NG_Horizontal.step"
+		(model "${KIPRJMOD}/lib/3dmodels/SameSky_SJ1-3533NG_standin.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21395,7 +21395,7 @@
 			(uuid "175b5312-ecf9-4d7d-8fe5-f467d4588a3d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Audio.3dshapes/Jack_6.35mm_Neutrik_NMJ6HCD2_Horizontal.step"
+		(model "${KIPRJMOD}/lib/3dmodels/Neutrik_NMJ6HCD2_standin.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28253,7 +28253,7 @@
 			(uuid "8ebea0e2-1eb6-4953-9c5e-8c905c77c78c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Audio.3dshapes/Jack_6.35mm_Neutrik_NMJ6HCD2_Horizontal.step"
+		(model "${KIPRJMOD}/lib/3dmodels/Neutrik_NMJ6HCD2_standin.step"
 			(offset
 				(xyz 0 0 0)
 			)
