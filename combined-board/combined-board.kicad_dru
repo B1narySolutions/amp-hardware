@@ -1,0 +1,5 @@
+(version 1)
+
+(rule "TSOT-23-8 pads sit 0.15 mm apart"
+	(constraint clearance (min 0.15mm))
+	(condition "A.memberOfFootprint('U101') && B.memberOfFootprint('U101') && A.Type == 'Pad' && B.Type == 'Pad'"))

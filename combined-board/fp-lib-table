@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "combined-board")(type "KiCad")(uri "${KIPRJMOD}/lib/combined-board.pretty")(options "")(descr "Footprints KiCad's own library doesn't have"))
+)

@@ -1,0 +1,239 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "dc88ba05-7493-5a36-9cf8-d070ca0af3fb")
+	(paper "A4")
+	(title_block
+		(title "Combined amp board")
+		(date "2026-12-29")
+		(rev "1")
+		(company "B1nary Solutions")
+	)
+	(lib_symbols)
+	(text "Combined amp board: guitar in, neural amp on the Daisy Seed3, speaker and headphones out, 12 V battery"
+		(exclude_from_sim no)
+		(at 20 20 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "550ac823-2518-505d-834b-aa07c70c13e9")
+	)
+	(sheet
+		(at 25 45)
+		(size 100 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c8e186bb-58bf-5911-9530-7ea824bd006f")
+		(property "Sheetname" "Power: battery input, protection, 5 V"
+			(at 25 44 0)
+			(effects
+				(font
+					(size 1.8 1.8)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 25 76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "combined-board"
+				(path "/dc88ba05-7493-5a36-9cf8-d070ca0af3fb"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "12 V battery pack in, protected and switched.\n5 V at 3 A for the Daisy, analog parts and touchscreen."
+		(exclude_from_sim no)
+		(at 29 53 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "5aba4e1f-4f13-5c1b-ae96-6b44f242b0ea")
+	)
+	(sheet
+		(at 155 45)
+		(size 100 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d5ce1a14-98ca-51b7-a308-780601ae1709")
+		(property "Sheetname" "Speaker amplifier"
+			(at 155 44 0)
+			(effects
+				(font
+					(size 1.8 1.8)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "speaker.kicad_sch"
+			(at 155 76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "combined-board"
+				(path "/dc88ba05-7493-5a36-9cf8-d070ca0af3fb"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "Class-D amp for one 4 ohm speaker, about 17 W."
+		(exclude_from_sim no)
+		(at 159 53 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "c9e42deb-61f2-5e75-8c9d-ac811f4bbef7")
+	)
+	(sheet
+		(at 25 100)
+		(size 100 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d58ff93f-95d9-5ab6-9edc-b55f8c0e8799")
+		(property "Sheetname" "Guitar input, AUX input, headphone output"
+			(at 25 99 0)
+			(effects
+				(font
+					(size 1.8 1.8)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "audio.kicad_sch"
+			(at 25 131 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "combined-board"
+				(path "/dc88ba05-7493-5a36-9cf8-d070ca0af3fb"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "Guitar buffer, AUX input, headphone amp and jacks."
+		(exclude_from_sim no)
+		(at 29 108 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "e0fb2e14-7007-5df9-ba0c-91b506395565")
+	)
+	(sheet
+		(at 155 100)
+		(size 100 30)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "47c77949-71bd-59a4-9546-3ca8ecb0ec4f")
+		(property "Sheetname" "Daisy Seed3 and touchscreen"
+			(at 155 99 0)
+			(effects
+				(font
+					(size 1.8 1.8)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "daisy.kicad_sch"
+			(at 155 131 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "combined-board"
+				(path "/dc88ba05-7493-5a36-9cf8-d070ca0af3fb"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "Daisy Seed3 sockets, touchscreen connectors,\nmounting holes."
+		(exclude_from_sim no)
+		(at 159 108 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "7b0c5a58-2b87-5cf7-b39d-433ae7c957f8")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
