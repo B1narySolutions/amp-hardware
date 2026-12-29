@@ -662,7 +662,7 @@
 			)
 		)
 	)
-	(symbol "MAX9722AEUE"
+	(symbol "TPA6130A2RTJ"
 		(pin_names
 			(offset 0.762)
 		)
@@ -670,15 +670,15 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "U"
-			(at 0 16.74 0)
+			(at 0 24.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "MAX9722AEUE"
-			(at 0 -16.74 0)
+		(property "Value" "TPA6130A2RTJ"
+			(at 0 -24.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -694,7 +694,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.analog.com/en/products/max9722a.html"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tpa6130a2.pdf"
 			(at 0 0 0)
 			(hide yes)
 			(effects
@@ -703,7 +703,7 @@
 				)
 			)
 		)
-		(property "Description" "Ground-referenced stereo headphone amplifier, external gain, TSSOP-16"
+		(property "Description" "Ground-referenced stereo headphone amplifier with I2C volume control, WQFN-20"
 			(at 0 0 0)
 			(hide yes)
 			(effects
@@ -712,10 +712,10 @@
 				)
 			)
 		)
-		(symbol "MAX9722AEUE_0_1"
+		(symbol "TPA6130A2RTJ_0_1"
 			(rectangle
-				(start -8.89 15.24)
-				(end 8.89 -15.24)
+				(start -8.89 22.86)
+				(end 8.89 -22.86)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -725,29 +725,11 @@
 				)
 			)
 		)
-		(symbol "MAX9722AEUE_1_1"
+		(symbol "TPA6130A2RTJ_1_1"
 			(pin input line
-				(at -11.43 12.7 0)
+				(at -11.43 17.78 0)
 				(length 2.54)
-				(name "INL-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "16"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -11.43 10.16 0)
-				(length 2.54)
-				(name "INL+"
+				(name "LEFTINM"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -763,45 +745,9 @@
 				)
 			)
 			(pin input line
-				(at -11.43 5.08 0)
+				(at -11.43 10.16 0)
 				(length 2.54)
-				(name "INR-"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -11.43 2.54 0)
-				(length 2.54)
-				(name "INR+"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -11.43 -2.54 0)
-				(length 2.54)
-				(name "~{SHDN}"
+				(name "LEFTINP"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -816,10 +762,10 @@
 					)
 				)
 			)
-			(pin passive line
-				(at -11.43 -7.62 0)
+			(pin input line
+				(at -11.43 2.54 0)
 				(length 2.54)
-				(name "C1P"
+				(name "RIGHTINP"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -834,10 +780,28 @@
 					)
 				)
 			)
-			(pin passive line
-				(at -11.43 -12.7 0)
+			(pin input line
+				(at -11.43 -5.08 0)
 				(length 2.54)
-				(name "C1N"
+				(name "RIGHTINM"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -11.43 -10.16 0)
+				(length 2.54)
+				(name "~{SD}"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -852,10 +816,46 @@
 					)
 				)
 			)
-			(pin output line
-				(at 11.43 12.7 180)
+			(pin bidirectional line
+				(at -11.43 -12.7 0)
 				(length 2.54)
-				(name "OUTL"
+				(name "SDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -11.43 -15.24 0)
+				(length 2.54)
+				(name "SCL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 11.43 17.78 180)
+				(length 2.54)
+				(name "HPLEFT"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -871,45 +871,9 @@
 				)
 			)
 			(pin output line
-				(at 11.43 7.62 180)
+				(at 11.43 12.7 180)
 				(length 2.54)
-				(name "OUTR"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "12"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 11.43 2.54 180)
-				(length 2.54)
-				(name "PVDD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 11.43 0 180)
-				(length 2.54)
-				(name "SVDD"
+				(name "HPRIGHT"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -925,9 +889,81 @@
 				)
 			)
 			(pin power_in line
-				(at 11.43 -2.54 180)
+				(at 11.43 7.62 180)
 				(length 2.54)
-				(name "SVDD"
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 11.43 5.08 180)
+				(length 2.54)
+				(name "VDD"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 11.43 0 180)
+				(length 2.54)
+				(name "CPP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 11.43 -5.08 180)
+				(length 2.54)
+				(name "CPN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 11.43 -10.16 180)
+				(length 2.54)
+				(name "CPVSS"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -942,17 +978,17 @@
 					)
 				)
 			)
-			(pin power_out line
-				(at 11.43 -7.62 180)
+			(pin passive line
+				(at 11.43 -12.7 180)
 				(length 2.54)
-				(name "PVSS"
+				(name "CPVSS"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "7"
+				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -961,9 +997,63 @@
 				)
 			)
 			(pin power_in line
-				(at 11.43 -10.16 180)
+				(at -6.35 -25.4 90)
 				(length 2.54)
-				(name "SVSS"
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -3.81 -25.4 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -1.27 -25.4 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 1.27 -25.4 90)
+				(length 2.54)
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -979,16 +1069,16 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -17.78 90)
+				(at 3.81 -25.4 90)
 				(length 2.54)
-				(name "PGND"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "5"
+				(number "19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -997,16 +1087,16 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -17.78 90)
+				(at 6.35 -25.4 90)
 				(length 2.54)
-				(name "SGND"
+				(name "GND"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "8"
+				(number "21"
 					(effects
 						(font
 							(size 1.27 1.27)

@@ -18,8 +18,8 @@ Status: laid out, not ordered. `amp-board/DESIGN.md` lists what is still open.
 ## The combined board
 
 A second, independent design of the same thing, in `combined-board/`: 4 layers, 100 × 90 mm, with the 5 V converter on the
-board and every part soldered by JLCPCB. It keeps the rev 2 audio board's Daisy pins, so that firmware runs on it. Status:
-laid out, not ordered. `combined-board/DESIGN.md` has the connections, decisions, open items and how to order it.
+board and every part soldered by JLCPCB. It needs its own firmware for the headphones and speaker level. Status: laid out,
+not ordered. `combined-board/DESIGN.md` has the connections, decisions, firmware needs, open items and how to order it.
 
 ## Where to look
 
