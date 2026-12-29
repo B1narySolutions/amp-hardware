@@ -220,7 +220,7 @@
 			)
 		)
 	)
-	(text "Daisy Seed3 sockets, touchscreen connectors,\nmounting holes."
+	(text "Daisy Seed3 sockets, touchscreen terminal,\nmounting holes."
 		(exclude_from_sim no)
 		(at 159 108 0)
 		(effects
