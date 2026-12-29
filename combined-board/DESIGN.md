@@ -12,8 +12,7 @@ JLCPCB makes the board and solders every part, all on the top side. The Daisy pl
 | 12 V IN | Talentcell pack's 12 V output, 5.5 × 2.1 mm plug, center positive |
 | SWITCH | On/off switch. Closed is on, so with no switch fitted, join the two terminals with a wire |
 | SPK+ / SPK− | 4 Ω speaker. Neither wire may touch ground |
-| DISPLAY 5 V USB | USB-A to USB-C cable to the touchscreen. Power only |
-| DISPLAY UART | GND to GND, TX to the touchscreen's RX, RX to its TX |
+| DISPLAY | Waveshare ESP32-S3-Touch-LCD-7B, with its SW1 on UART2: 5V to J9 pin 2, GND to J9 pin 1, TX to H3 pin 3, RX to H3 pin 4. Leave H3 pin 1 (3.3 V) unconnected |
 | GUITAR, AUX IN, PHONES | 6.35 mm, 3.5 mm and 3.5 mm jacks |
 | LINE OUT | 6.35 mm mono cable to a mixer, interface or another amp, or to GUITAR for a loopback test |
 
@@ -28,6 +27,10 @@ JLCPCB makes the board and solders every part, all on the top side. The Daisy pl
 - **A speaker amp fault latches** until the power is switched off and on: retrying would keep pulsing a shorted wire.
 - **Each supply goes to one place:** the class D takes the battery directly; the analog parts, the Daisy and the
   touchscreen each have their own filtered or fused 5 V branch.
+- **The touchscreen takes 5 V on its "5V output" header (J9).** On Waveshare's schematic that header is the same net as its
+  native USB-C port's VBUS, with no diode or switch between them. So never plug that port into a computer while DISPLAY is
+  wired: the two supplies would fight. Its USB-to-UART port has an ideal diode (Q10) that keeps this board's 5 V out of the
+  computer, but the computer can still power this board's 5 V, so unwire DISPLAY's 5V before using that port too.
 - **LINE OUT carries the speaker signal** (`AUDIO_OUT_2`) through its own buffer, so a short on the cable doesn't reach the
   Daisy or the speaker. It has no hardware mute: it plays whenever the Daisy does. In `make hwtest`, LINE OUT to GUITAR
   takes the place of the rev 2 board's J5 to J1 cable, with about the same gain (−3 dB).
