@@ -2,7 +2,7 @@
 
 What the schematic and layout can't show. Circuit values and pins are in the schematic; its notes explain each circuit.
 
-One 100 × 80 mm, 4-layer board with everything except the battery, speaker, touchscreen, on/off switch and Daisy Seed3.
+One 100 × 90 mm, 4-layer board with everything except the battery, speaker, touchscreen, on/off switch and Daisy Seed3.
 JLCPCB makes the board and solders every part, all on the top side. The Daisy plugs into its two sockets by hand.
 
 ## Connections
@@ -15,6 +15,7 @@ JLCPCB makes the board and solders every part, all on the top side. The Daisy pl
 | DISPLAY 5 V USB | USB-A to USB-C cable to the touchscreen. Power only |
 | DISPLAY UART | GND to GND, TX to the touchscreen's RX, RX to its TX |
 | GUITAR, AUX IN, PHONES | 6.35 mm, 3.5 mm and 3.5 mm jacks |
+| LINE OUT | 6.35 mm mono cable to a mixer, interface or another amp, or to GUITAR for a loopback test |
 
 ## Decisions
 - **The rev 2 audio board's firmware runs unchanged:** pins 14–19, 22, 23, 25 and 28 have the same jobs and scaling.
@@ -27,6 +28,9 @@ JLCPCB makes the board and solders every part, all on the top side. The Daisy pl
 - **A speaker amp fault latches** until the power is switched off and on: retrying would keep pulsing a shorted wire.
 - **Each supply goes to one place:** the class D takes the battery directly; the analog parts, the Daisy and the
   touchscreen each have their own filtered or fused 5 V branch.
+- **LINE OUT carries the speaker signal** (`AUDIO_OUT_2`) through its own buffer, so a short on the cable doesn't reach the
+  Daisy or the speaker. It has no hardware mute: it plays whenever the Daisy does. In `make hwtest`, LINE OUT to GUITAR
+  takes the place of the rev 2 board's J5 to J1 cable, with about the same gain (−3 dB).
 - **Layers:** signals and power on top, an unbroken ground plane under it, then a plane split into VBAT, +5V, +5VA and
   ground, then ground with a few signals.
 - **`silk_edge_clearance` is ignored:** the connectors' outlines run past the board edge, and JLC trims them.
@@ -34,7 +38,7 @@ JLCPCB makes the board and solders every part, all on the top side. The Daisy pl
 
 ## Open items
 - **Nothing here has been built or measured.** Check the first board with a current-limited supply before the battery.
-- **The Daisy's USB-C faces the left edge,** and there is no enclosure drawing yet to check any connector against.
+- **The Daisy's USB-C faces the left edge,** and the enclosure isn't designed yet, so this board sets the jack positions.
 - **MAX9722AEUE+ and SJ1-3535NG had the least stock** (74 and 43 on 2026-12-29).
 
 ## First power-up

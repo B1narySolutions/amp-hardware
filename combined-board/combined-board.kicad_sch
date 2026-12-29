@@ -142,7 +142,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "d58ff93f-95d9-5ab6-9edc-b55f8c0e8799")
-		(property "Sheetname" "Guitar input, AUX input, headphone output"
+		(property "Sheetname" "Guitar and AUX inputs, headphone and line outputs"
 			(at 25 99 0)
 			(effects
 				(font
@@ -168,7 +168,7 @@
 			)
 		)
 	)
-	(text "Guitar buffer, AUX input, headphone amp and jacks."
+	(text "Guitar buffer, AUX input, headphone amp,\nline output and jacks."
 		(exclude_from_sim no)
 		(at 29 108 0)
 		(effects
