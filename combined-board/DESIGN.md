@@ -39,6 +39,9 @@ JLCPCB makes the board and solders every part, all on the top side. The Daisy pl
 ## Open items
 - **Nothing here has been built or measured.** Check the first board with a current-limited supply before the battery.
 - **The Daisy's USB-C faces the left edge,** and the enclosure isn't designed yet, so this board sets the jack positions.
+- **The 3D models named `standin` are simple shapes** drawn for this board: J101, J301–J304, F101 and the Daisy. Their
+  plan outlines follow the footprints, but heights and the jacks' axis heights are estimates. Take panel hole heights
+  from the real parts or the datasheet drawings.
 - **MAX9722AEUE+ and SJ1-3535NG had the least stock** (74 and 43 on 2026-12-29).
 
 ## First power-up
