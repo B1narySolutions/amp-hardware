@@ -49,7 +49,8 @@ JLCPCB makes the board and solders every part, all on the top side. The Daisy pl
 
 ## First power-up
 1. Daisy, speaker and touchscreen unplugged. 12 V at a 0.3 A limit, switch terminals joined.
-2. TP101 reads the supply voltage, TP102 5.0 V ± 0.1 V, TP103 the same. The green light is on.
+2. TP101 (BATTERY 12V) reads the supply voltage, TP102 (MAIN 5V) 5.0 V ± 0.1 V, TP103 (ANALOG 5V) the same. Clip the
+   meter's black lead to TP104 (GND). The green light is on.
 3. Lower the supply slowly: TP101 drops out near 9.4 V. Raise it: back near 9.9 V.
 4. Power off, plug in the Daisy with its USB end at the left edge, power on, then run the rev 2 firmware's hardware tests.
 5. Add headphones, the touchscreen, and the speaker last, at low volume.
