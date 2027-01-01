@@ -2,7 +2,7 @@
 
 What the schematic and layout can't show. Circuit values and pins are in the schematic; its notes explain each circuit.
 
-One 100 × 90 mm, 4-layer board with everything except the battery, speaker, touchscreen, on/off switch and Daisy Seed3.
+One 85 × 74 mm, 4-layer board with everything except the battery, speaker, touchscreen, on/off switch and Daisy Seed3.
 JLCPCB makes the board and solders every part, all on the top side. The Daisy plugs into its two sockets by hand.
 
 ## Connections
@@ -78,6 +78,12 @@ Deleted, and what would bring each back:
   `make hwtest`, LINE OUT to GUITAR takes the place of the rev 2 board's J5 to J1 cable, with about the same gain (−3 dB).
 - **C302 is C0G and C304 electrolytic** because other ceramic capacitors turn cabinet vibration into noise, and the
   guitar input's gain would make it audible.
+- **The size is set by the parts that can't shrink.** The depth is the speaker terminal, filter coils, speaker amp and LINE
+  OUT jack in one column. The width is the Daisy, the speaker amp and the 5 V converter side by side.
+- **The smaller board runs warmer.** Calculated, not measured: about 30 °C above the air around it with 17 W of steady
+  sine into the speaker, where a 100 × 90 mm board would be at about 20 °C. Music averages far less. Give the enclosure
+  some airflow, and feel U201 and U102 on the first long test.
+- **The guitar input, up to its buffer, stays over 25 mm from every switching node,** across an unbroken ground plane.
 - **Layers:** signals and power on top, an unbroken ground plane under it, then a plane split into VBAT, +5V, +5VA and
   ground, then ground with a few signals.
 - **`silk_edge_clearance` is ignored:** the connectors' outlines run past the board edge, and JLC trims them.
