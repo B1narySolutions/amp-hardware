@@ -29,8 +29,9 @@ Every part has to answer to one of these. A part that answered to none was delet
 | No thump at power-up, and silence if the Daisy hangs | rev 2 audio board |
 
 Deleted, and what would bring each back:
-- **The 9.4 V cutoff and 15.7 V limit** on the LTC4365. The pack protects its own cells, and a second cutoff could switch
-  the amp off and on under loud playing near empty. The 5 V converter still stops near 7.5 V and returns near 8.1 V, and
+- **The 9.4 V cutoff and 15.7 V limit** on the LTC4365. This relies on the Talentcell pack's own cutoff: its page
+  gives 9 V as the lowest output but no cutoff voltage. A second cutoff could switch the amp off and on under loud
+  playing near empty. Bring it back for a battery without protection. The 5 V converter still stops near 7.5 V and returns near 8.1 V, and
   takes the speaker amp with it. Everything after Q101 is rated for 25 V or more, so a 24 V adapter does no damage.
 - **The LINE OUT buffer.** R322 (1 kΩ) keeps a shorted cable away from the speaker signal, and D306 takes static.
   A mixer's 10 kΩ input loses 0.8 dB. Bring it back for cables longer than about 50 m.
