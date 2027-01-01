@@ -121,7 +121,7 @@ amp-firmware's `BOARD=combined` build does all of this. Pins 14, 15, 22 and 25 m
 5. Add headphones, the touchscreen, and the speaker last, at low volume.
 
 ## Ordering
-`make combined-order BOARDS=5` checks the schematic and board, writes the Gerbers (zip), BOM and CPL to `fab/`, then
+`make order BOARDS=5` checks the schematic and board, writes the Gerbers (zip), BOM and CPL to `fab/`, then
 checks that JLCPCB has every part in stock for that many boards. Off a Mac, add `KICAD_CLI=kicad-cli`.
 
 - 4 layers, 1.6 mm, stackup JLC04161H-7628, assembly on the top side, through-hole parts included.

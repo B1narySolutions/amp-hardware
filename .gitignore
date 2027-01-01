@@ -7,5 +7,5 @@
 __pycache__/
 
 # Generated order files: regenerate with the jobsets; attached to the release of each order tag
-amp-board/fab/
+legacy/amp-board/fab/
 combined-board/fab/

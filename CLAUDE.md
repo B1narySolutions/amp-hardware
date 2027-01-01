@@ -2,25 +2,22 @@
 
 KiCad 10 hardware for a capstone guitar amp. `make check` runs every check; `make help` lists the rest.
 
-- `amp-board/` is the only live design, not ordered yet. Change its parts and circuits freely.
-- `legacy/` holds the two boards it grew out of, **frozen as ordered** (2026-11-05). Don't edit it unless the user asks or
-  a bring-up result has to go into its test plan. Nothing in `amp-board/` has to match it.
+- `combined-board/` is the only live design, not ordered yet. Change its parts and circuits freely.
+- `legacy/` is **frozen**: the audio and power boards as ordered (2026-11-05), and `legacy/amp-board/`, an earlier
+  combined design that was never ordered. Don't edit it unless the user asks or a bring-up result has to go into a test
+  plan. Nothing in `combined-board/` has to match it.
 
 ## Where each fact lives
 
 Each fact has one home; point to it, don't copy it.
-- **The schematic and board** are the design, and the schematic's fields are the only parts list. Parts that are ordered
-  but aren't on the board are symbols too (X101–X109, U102).
-- **`amp-board/checks/`** says what the design has to do. When a claim can be a test or a `.kicad_dru` rule, write that,
-  not prose. Put the reason in the assertion's message.
-- **`amp-board/DESIGN.md`** holds only what those can't: reasons, datasheet limits, decisions, open items.
-- **`amp-board/TEST_PLAN.md`**: `make check` recomputes its meter readings; recheck the others by hand after a change.
-- **`amp-board/fab/`** is generated and ignored by git. Never edit it.
+- **The schematic and board** are the design, and the schematic's fields are the only parts list.
+- **`combined-board/DESIGN.md`** holds what those can't: the requirements, reasons, datasheet limits, decisions, firmware
+  needs, open items and the first power-up steps. When a claim can be a `.kicad_dru` rule, write that, not prose.
+- **`combined-board/fab/`** is generated and ignored by git. Never edit it.
 
 ## Working on the board
 
-- **Before every commit** run `make check`. After adding a check, run `make mutate`: it breaks the design on purpose and
-  lists what the tests miss.
+- **Before every commit** run `make check`.
 - **The user doesn't open KiCad.** Edit through `kicad-cli`, jobsets and the IPC API with the skills in
   [roccoagain/kicad-agent-skills](https://github.com/roccoagain/kicad-agent-skills) (`kicad-schematic`, `kicad-board`,
   `kicad-check`, `kicad-export`, `kicad-review`, `kicad-bringup`), installed per machine. If they're missing, offer
@@ -43,7 +40,7 @@ fast-forward `main`. KiCad files merge badly, so only one session at a time may 
 ## When the user orders the board
 
 Only the user places an order.
-1. `make order` checks the board against JLC's limits and writes `amp-board/fab/`. Then check stock.
-2. `make render` redraws `amp-board/render/`.
-3. Commit, tag it `amp-board-vN` (N = the schematic's title-block revision), push the tag, and attach `amp-board/fab/` to a
-   GitHub release of it. Raise the revision in the next commit.
+1. `make order BOARDS=N` checks the board, writes `combined-board/fab/` and checks JLC's stock.
+2. `make render` redraws `combined-board/render/`.
+3. Commit, tag it `combined-board-vN` (N = the schematic's title-block revision), push the tag, and attach
+   `combined-board/fab/` to a GitHub release of it. Raise the revision in the next commit.
