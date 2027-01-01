@@ -9,15 +9,34 @@ JLCPCB makes the board and solders every part, all on the top side. The Daisy pl
 
 | Connector | Wire to |
 |---|---|
-| 12 V IN | Talentcell pack's 12 V output, 5.5 × 2.1 mm plug, center positive |
+| 12 V IN | Any 12 V pack that can supply 4 A, 5.5 × 2.1 mm plug, center positive. See "Battery" |
 | SWITCH | On/off switch. Closed is on, so with no switch fitted, join the two terminals with a wire |
 | SPK+ / SPK− | 4 Ω speaker. Neither wire may touch ground |
 | DISPLAY | Waveshare ESP32-S3-Touch-LCD-7B, with its SW1 on UART2: 5V to J9 pin 2, GND to J9 pin 1, TX to H3 pin 3, RX to H3 pin 4. Leave H3 pin 1 (3.3 V) unconnected |
 | GUITAR, AUX IN, PHONES | 6.35 mm, 3.5 mm and 3.5 mm jacks |
 | LINE OUT | 6.35 mm mono cable to a mixer, interface or another amp, or to GUITAR for a loopback test |
 
+## Battery
+
+| J103 | Packs | Switches off | Switches on |
+|---|---|---|---|
+| Jumper on | 3-cell lithium-ion or lithium-polymer (12.6 V full), the Talentcell included, and 12 V adapters | 9.4 V | 10.2 V |
+| No jumper | 4-cell LiFePO4, 12 V lead-acid | 10.8 V | 11.7 V |
+
+- **With no jumper the amp switches off early, never late,** so a lost jumper can't drain a pack too far. JLCPCB fits the
+  header; the 2.54 mm jumper cap is bought separately.
+- **One setting covers LiFePO4 and lead-acid.** 10.8 V is above the 10.0 V where a LiFePO4 pack's own protection acts
+  (Rolls S12-100LFP) and the 9.6 to 10.5 V end of discharge for lead-acid (Yuasa NP7-12, 1 hour to 20 hour rates).
+- **Tolerance:** with 1% resistors and the LTC4365's 492.5 to 507.5 mV trip point, the cutoffs fall in 9.1 to 9.8 V and
+  10.4 to 11.1 V.
+- **The gap before it switches back on** is wider than the LTC4365's own 5%, because a tired pack's voltage climbs back once
+  the amp stops. R104 makes it, through the FAULT pin. The same higher voltage applies each time the switch turns on, and
+  without the jumper it can be as high as 12.3 V, so a 12 V adapter needs the jumper.
+- **Not supported:** 2-cell packs, which are below the cutoff, and 4-cell lithium-ion, because 10.8 V is too low for it.
+- **The pack needs its own charger and a fuse or protection circuit** for faults in its own wiring, before F101.
+
 ## Requirements
-Every part has to answer to one of these. A part that answered to none was deleted (2027-01-01, 151 parts to 107).
+Every part has to answer to one of these. A part that answered to none was deleted (2027-01-01, 151 parts to 113).
 
 | Requirement | Set by |
 |---|---|
@@ -25,14 +44,12 @@ Every part has to answer to one of these. A part that answered to none was delet
 | LINE OUT on a 6.35 mm jack, for loopback tests and recording, also with headphones in | Asked for |
 | The touchscreen's power and data on one connector, and labeled test points | Asked for |
 | Guitar, AUX and headphone jacks, a 4 Ω speaker, battery level, mute with headphones in | rev 2 audio board |
+| Any 12 V pack, switched off before it is drained too far | Asked for |
 | A reversed plug, a wrong adapter or a shorted wire does no lasting damage | This design |
 | No thump at power-up, and silence if the Daisy hangs | rev 2 audio board |
 
 Deleted, and what would bring each back:
-- **The 9.4 V cutoff and 15.7 V limit** on the LTC4365. This relies on the Talentcell pack's own cutoff: its page
-  gives 9 V as the lowest output but no cutoff voltage. A second cutoff could switch the amp off and on under loud
-  playing near empty. Bring it back for a battery without protection. The 5 V converter still stops near 7.5 V and returns near 8.1 V, and
-  takes the speaker amp with it. Everything after Q101 is rated for 25 V or more, so a 24 V adapter does no damage.
+- **The 15.7 V limit** on the LTC4365. Everything after Q101 is rated for 25 V or more, so a 24 V adapter does no damage.
 - **The LINE OUT buffer.** R322 (1 kΩ) keeps a shorted cable away from the speaker signal, and D306 takes static.
   A mixer's 10 kΩ input loses 0.8 dB. Bring it back for cables longer than about 50 m.
 - **The speaker amp's snubbers.** TI lists them as optional (SLOS708 7.3.14). Bring them back if it upsets a radio.
@@ -88,12 +105,14 @@ amp-firmware's `BOARD=combined` build does all of this. Pins 14, 15, 22 and 25 m
 - **SJ1-3535NG, the headphone jack, has the least stock** (40 on 2027-01-01). Buy it early if the order waits.
 
 ## First power-up
-1. Daisy, speaker and touchscreen unplugged. 12 V at a 0.3 A limit, switch terminals joined.
+1. Daisy, speaker and touchscreen unplugged. J103 jumper on, switch terminals joined, 12 V at a 0.3 A limit.
 2. TP101 (BATTERY 12V) reads the supply voltage, TP102 (MAIN 5V) 5.0 V ± 0.1 V, TP103 (ANALOG 5V) the same. Clip the
    meter's black lead to TP104 (GND). The green light is on.
-3. Power off, plug in the Daisy with its USB end at the left edge, power on, then run `make hwtest BOARD=combined` in
+3. Lower the supply slowly: TP101 drops to 0 V near 9.4 V. Raise it: back near 10.2 V. Without the jumper, 10.8 V and
+   11.7 V.
+4. Power off, plug in the Daisy with its USB end at the left edge, power on, then run `make hwtest BOARD=combined` in
    amp-firmware's `seed/`. It checks the supply, and with each loopback cable the jacks and headphone detect.
-4. Add headphones, the touchscreen, and the speaker last, at low volume.
+5. Add headphones, the touchscreen, and the speaker last, at low volume.
 
 ## Ordering
 `make combined-order BOARDS=5` checks the schematic and board, writes the Gerbers (zip), BOM and CPL to `fab/`, then
