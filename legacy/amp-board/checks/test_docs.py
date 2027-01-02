@@ -7,16 +7,16 @@ import unittest
 import bench
 import design
 
-ROOT = os.path.dirname(design.BOARD_DIR)
+ROOT = design.BOARD_DIR
 DOCS = {}
-for _name in ("CLAUDE.md", "README.md", "amp-board/DESIGN.md", "amp-board/TEST_PLAN.md"):
+for _name in ("DESIGN.md", "TEST_PLAN.md"):
     with open(os.path.join(ROOT, _name), encoding="utf-8") as _f:
         DOCS[_name] = _f.read()
 NOTES = {}                                                             # the notes drawn on the schematic's sheets
 for _name in ("amp-board.kicad_sch", "power.kicad_sch"):
     with open(os.path.join(design.BOARD_DIR, _name), encoding="utf-8") as _f:
         NOTES[_name] = "\n\n".join(t.replace("\\n", " ") for t in re.findall(r'^\t\(text "((?:[^"\\]|\\.)*)"', _f.read(), re.M))
-BOARD_DOCS = {**NOTES, **{n: t for n, t in DOCS.items() if n.startswith("amp-board/")}}
+BOARD_DOCS = {**NOTES, **DOCS}
 REF = r"(?:TP|FB|JP|SW|[ACDFJLQRUXH])\d+"
 UNSEEN = (r"FB1 missing|J1 pin T joint|J4 pin \d joint"          # found by the steps that need a plug
           r"|U101 pins 1[34]-1[45] bridged")                     # both pins are at GND
@@ -61,14 +61,14 @@ class Docs(unittest.TestCase):
         self.assertEqual(problems(r"`(\+5V\w*|[A-Z0-9]+_[A-Z0-9_]+)`", lambda d, net: net in d.nets), [])
 
     def test_steps_exist(self):
-        plan = DOCS["amp-board/TEST_PLAN.md"]
+        plan = DOCS["TEST_PLAN.md"]
         steps = set(re.findall(r"^\| (\d[A-D]?\.\d+[a-c]?) \|", plan, re.M)) | set(re.findall(r"\*\*(\d\.\d) ", plan))
         self.assertEqual([r for r in re.findall(r"TEST_PLAN (\d[A-D]?\.\d+[a-c]?)", "".join(DOCS.values()))
                           if r not in steps], [])
         loose = re.findall(r"(?<![\d.≈<>±−-])(?<![≈<>±] )\b(\d[A-D]\.\d+[a-c]?|[1-8]\.\d\d[a-c]?)\b(?! ?(?:[VAΩkmµ%]|MΩ|to|and \d))", plan)
         self.assertEqual([r for r in loose if r not in steps and not re.match(r"\d\.\d+$", r)], [])
 
-    steps = bench.steps(DOCS["amp-board/TEST_PLAN.md"])
+    steps = bench.steps(DOCS["TEST_PLAN.md"])
 
     def test_readings(self):
         self.assertGreater(len(self.steps), 100)
@@ -98,7 +98,7 @@ class Docs(unittest.TestCase):
                 elif re.match(r"^\w[\w.-]*(/[\w.-]+)*/?$", code) and re.search(r"(\.(md|py|csv|kicad_\w+|pretty)|/)$", code):
                     ignored = subprocess.run(["git", "check-ignore", "-q", code], cwd=here).returncode == 0
                     self.assertTrue(ignored or any(os.path.exists(os.path.join(b, code)) for b in
-                                                   (here, ROOT, design.BOARD_DIR)), f"{name}: {code}")
+                                                   (here, ROOT)), f"{name}: {code}")
 
     def test_headings_quoted_exist(self):
         heads = {h for t in DOCS.values() for h in re.findall(r"^#+ (.+)$", t, re.M)}

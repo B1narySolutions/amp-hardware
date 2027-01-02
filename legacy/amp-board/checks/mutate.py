@@ -50,7 +50,7 @@ def circuit_faults(d):
 
 def document_faults():
     """Each number, part and net in the board's documents, changed."""
-    for name in ("amp-board/DESIGN.md", "amp-board/TEST_PLAN.md"):
+    for name in ("DESIGN.md", "TEST_PLAN.md"):
         text = test_docs.DOCS[name]
         for kind, pattern, change in (("part", rf"(?<![\w.-]){test_docs.REF}\b(?!-)", lambda s: s + "99"),
                                       ("net", r"(?<=`)(?:\+5V\w*|[A-Z0-9]+_[A-Z0-9_]+)(?=`)", lambda s: s + "X"),
@@ -110,7 +110,7 @@ def main():
     for kind, where, name, text in document_faults():
         for docs in (test_docs.DOCS, test_docs.BOARD_DOCS):
             docs[name] = text
-        test_docs.Docs.steps = test_docs.bench.steps(test_docs.DOCS["amp-board/TEST_PLAN.md"])
+        test_docs.Docs.steps = test_docs.bench.steps(test_docs.DOCS["TEST_PLAN.md"])
         test_docs.Docs.test_stage_1_finds_assembly_faults = lambda self: None      # slow, and not about the text
         results.setdefault(kind, []).append((where, fails(test_docs.Docs)))
         for docs in (test_docs.DOCS, test_docs.BOARD_DOCS):
