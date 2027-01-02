@@ -3527,7 +3527,7 @@
 			)
 		)
 	)
-	(global_label "SPK_OFF"
+	(global_label "AMP_READY"
 		(shape bidirectional)
 		(at 139.7 60.96 180)
 		(fields_autoplaced yes)
@@ -3537,7 +3537,7 @@
 			)
 			(justify right)
 		)
-		(uuid "567c9c60-02e7-560b-bae7-9332a25c8572")
+		(uuid "359e5025-989f-560a-94b3-ab0fdebb6134")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 139.7 60.96 0)
 			(hide yes)
@@ -3569,7 +3569,7 @@
 			)
 		)
 	)
-	(global_label "SPK_EN"
+	(global_label "SPK_MUTE"
 		(shape bidirectional)
 		(at 139.7 66.04 180)
 		(fields_autoplaced yes)
@@ -3579,7 +3579,7 @@
 			)
 			(justify right)
 		)
-		(uuid "e16e00db-b4dd-54bf-bfed-a10696b4c373")
+		(uuid "09fa4ff3-4082-5dd8-9bb5-0e7bff1d5a0e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 139.7 66.04 0)
 			(hide yes)
@@ -3715,7 +3715,7 @@
 			)
 		)
 	)
-	(global_label "+5V_DAISY"
+	(global_label "+5V"
 		(shape bidirectional)
 		(at 139.7 93.98 180)
 		(fields_autoplaced yes)
@@ -3725,7 +3725,7 @@
 			)
 			(justify right)
 		)
-		(uuid "4f8f1906-8f0c-5467-b534-09f56e8b82e9")
+		(uuid "cf5ed1d6-88f0-51bf-9036-47d80702d0b8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 139.7 93.98 0)
 			(hide yes)
@@ -3736,7 +3736,7 @@
 			)
 		)
 	)
-	(text "Pins 14-19, 22, 23, 25 and 28 match the rev 2 audio board.\nNew: pins 12/13 I2C, 26 SPK_OFF, 27 HP_SD, 32 AMP_FAULT_N\n(low = speaker amp fault)."
+	(text "Pin 26 AMP_READY: open drain, low shuts the speaker amp down.\nPin 28 SPK_MUTE: high mutes it. Pin 32 AMP_FAULT_N: low is a fault,\nneeds the pin's own pull-up. Pin 23 HP_DETECT: high is plugged in."
 		(exclude_from_sim no)
 		(at 20.32 137.16 0)
 		(effects
@@ -3745,7 +3745,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "00b6b8fb-d99a-5fc1-84ae-ac5b63f2e5fa")
+		(uuid "0963995c-b2c6-5072-9d30-2d70ad2238ed")
 	)
 	(rectangle
 		(start 193.04 15.24)

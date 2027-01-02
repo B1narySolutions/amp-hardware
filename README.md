@@ -10,16 +10,18 @@ AUX inputs, an I2C headphone amp (TPA6130A2), the battery input, the 5 V distrib
 battery entry and class D amp on its right, all over a solid ground plane. The 5 V buck stays off the board. JLCPCB
 assembles the surface-mount parts; the rest is soldered by hand from a DigiKey order.
 
-We also call this board "rev 3", because it follows the audio board's rev 2. It is a new design with its own numbering, so
-its files and silkscreen say rev 1 and its first order will be tagged `amp-board-v1`.
+It is a new design with its own numbering, so its files and silkscreen say rev 1 and its first order will be tagged
+`amp-board-v1`.
 
 Status: laid out, not ordered. `amp-board/DESIGN.md` lists what is still open.
 
 ## The combined board
 
-A second, independent design of the same thing, in `combined-board/`: 4 layers, 100 × 90 mm, with the 5 V converter on the
+A second, independent design of the same thing, in `combined-board/`: 4 layers, 85 × 74 mm, with the 5 V converter on the
 board and every part soldered by JLCPCB. It needs its own firmware for the headphones and speaker level. Status: laid out,
 not ordered. `combined-board/DESIGN.md` has the connections, decisions, firmware needs, open items and how to order it.
+
+It is an entirely new board, not a third revision of the audio board, so its numbering starts at rev 1.
 
 ## Where to look
 

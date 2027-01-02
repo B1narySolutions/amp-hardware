@@ -8,7 +8,8 @@ B = amp-board
 SKILLS ?= $(HOME)/dev/kicad-agent-skills/skills
 ASSEMBLY = fab/assembly/amp-board
 .DEFAULT_GOAL := help
-.PHONY: check mutate readings diagnose points order render help
+.PHONY: check mutate readings diagnose points order render combined-order help
+BOARDS ?= 5
 
 check: ## ERC, DRC with parity, and the tests of the circuit, parts, layout and documents
 	cd $(B)/checks && $(PYTHON) -m unittest $(QUIET)
@@ -39,5 +40,8 @@ render: ## Redraw the pictures in amp-board/render/
 	cd $(B) && $(KICAD_CLI) pcb render --use-board-stackup-colors --background transparent --side bottom --quality basic \
 	  --width 1600 --height 1250 -o render/bottom.png amp-board.kicad_pcb $(QUIET)
 
+combined-order: ## Check combined-board/, write its JLC order files and check the parts are in stock (BOARDS=5)
+	cd combined-board && python3 -B export.py && python3 -B stock.py $(BOARDS)
+
 help: ## List these commands
-	@awk -F ':.*## ' '/^[a-z-]+:.*## / { printf "make %-10s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
+	@awk -F ':.*## ' '/^[a-z-]+:.*## / { printf "make %-15s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
